@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>日本声優名鑑 — SEIYUU ATLAS｜有名声優プロフィール・声質・登場作品＆公式PV図鑑</title>
+  <meta
+    name="description"
+    content="日本の有名声優48名をレジェンドから次世代スターまで厳選収録。声質・所属事務所・経歴・代表登場作品を、肖像権・著作権に配慮した音響紋章タイポグラフィと公式YouTube PV埋め込みで巡る声優アーカイブサイト。"
+  />
+  <meta name="keywords" content="声優,日本声優名鑑,有名声優,一覧,アニメ,代表作,公式PV,声質,声優アワード,アーカイブ" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="日本声優名鑑 — SEIYUU ATLAS｜有名声優・登場作品＆公式PV図鑑" />
+  <meta
+    property="og:description"
+    content="日本の有名声優48名と代表登場作品を、著作権・肖像権に配慮した公式YouTube PV埋め込み＆音響紋章デザインで探索できるWeb図鑑。"
+  />
+  <meta property="og:url" content="https://pg-darksan.github.io/seiyuu-atlas/" />
+  <meta property="og:image" content="https://pg-darksan.github.io/seiyuu-atlas/assets/hero-studio.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="canonical" href="https://pg-darksan.github.io/seiyuu-atlas/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Shippori+Mincho+B1:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("seiyuu_atlas_theme");
+        if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- ======================================================================
+       Site Header
+       ====================================================================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-home-link" aria-label="日本声優名鑑 トップへ">
+        <span class="brand-seal" aria-hidden="true">声</span>
+        <span class="brand-text">
+          <span class="brand-title">日本声優名鑑</span>
+          <span class="brand-sub">SEIYUU ATLAS</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="メインナビゲーション">
+        <a href="#directory" class="nav-link" id="nav-directory-link">声優名鑑</a>
+        <a href="#works-theater" class="nav-link" id="nav-theater-link">代表作PVシアター</a>
+        <a href="#history" class="nav-link" id="nav-history-link">日本の声優史</a>
+        <a href="#rights-policy" class="nav-link" id="nav-rights-link">権利ポリシー</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#visitor-counter-section" class="header-counter" id="header-visitor-counter" title="サイト累計来客数を見る">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+          <span class="header-counter-label">来客</span>
+          <span class="header-counter-num tabular" id="header-visitor-count">---</span>
+        </a>
+
+        <a
+          href="https://hisator-notebook.com/"
+          target="_blank"
+          rel="sponsored noopener noreferrer"
+          class="header-pr-pill"
+          id="header-hisator-pr"
+          title="PR広告：HisatorNotebook 公式サイトへ"
+        >
+          <picture>
+            <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+            <img src="./assets/hisator-logo.png" alt="" width="20" height="20" class="header-pr-logo" decoding="async" />
+          </picture>
+          <span class="header-pr-name">HisatorNotebook</span>
+          <span class="pr-mini-badge">PR</span>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle-btn"
+          aria-label="ライト／ダークテーマを切替"
+          title="ライト／ダーク切替"
+        >
+          <svg id="theme-icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="theme-icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l1.41-1.41M19.07 4.93l1.41-1.41"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         Hero Showcase
+         ==================================================================== -->
+    <section class="hero" aria-label="日本声優名鑑の概要と検索">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-eyebrow">JAPANESE VOICE ACTORS ARCHIVE · 1960s — 2026</p>
+          <h1 class="hero-title">声で物語に命を吹き込む、<br />日本の名声優アーカイブ。</h1>
+          <p class="hero-lead">
+            昭和・平成のレジェンドから令和の話題作を牽引する実力派・次世代スターまで、日本の有名声優48名を厳選収録。肖像権・著作権に配慮し、人物写真や無断転載画像は一切使わず、音響紋章と公式チャンネルの埋め込みPVで代表作と声の魅力を辿れます。
+          </p>
+
+          <form class="hero-search-form" id="global-search-form" role="search">
+            <svg class="hero-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <label for="search-input" class="sr-only">声優名・登場作品名・キャラクター名・事務所・声質で検索</label>
+            <input
+              type="search"
+              id="search-input"
+              class="hero-search-input"
+              placeholder="声優名・作品名・キャラ名・事務所で検索（例：鬼滅の刃、フリーレン、五条悟、青二）"
+              autocomplete="off"
+            />
+            <button type="button" class="hero-search-clear" id="search-clear-btn" aria-label="検索をクリア" hidden>✕</button>
+            <span class="hero-search-kbd" aria-hidden="true">/</span>
+          </form>
+
+          <div class="quick-tags" aria-label="おすすめ検索キーワード">
+            <span class="quick-tags-label">注目検索：</span>
+            <button type="button" class="quick-tag-btn" data-quick-query="鬼滅の刃">鬼滅の刃</button>
+            <button type="button" class="quick-tag-btn" data-quick-query="葬送のフリーレン">葬送のフリーレン</button>
+            <button type="button" class="quick-tag-btn" data-quick-query="呪術廻戦">呪術廻戦</button>
+            <button type="button" class="quick-tag-btn" data-quick-query="ONE PIECE">ONE PIECE</button>
+            <button type="button" class="quick-tag-btn" data-quick-query="進撃の巨人">進撃の巨人</button>
+            <button type="button" class="quick-tag-btn" data-quick-query="低音・渋み">低音・渋み</button>
+          </div>
+
+          <div class="hero-stats" aria-label="収録データ概要">
+            <div class="hero-stat">
+              <span class="hero-stat-num tabular" id="stat-actor-count">48</span>
+              <span class="hero-stat-label">厳選収録声優</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num tabular" id="stat-role-count">240</span>
+              <span class="hero-stat-label">代表登場作品</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num tabular" id="stat-pv-count">43</span>
+              <span class="hero-stat-label">公式PV埋め込み</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num tabular" id="hero-visitor-count">---</span>
+              <span class="hero-stat-label">累計来客数</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-frame">
+            <picture>
+              <source srcset="./assets/hero-studio.webp" type="image/webp" />
+              <img
+                src="./assets/hero-studio.jpg"
+                alt="コンデンサーマイクとアフレコ台本が置かれた静かな録音スタジオブースのオリジナルイラスト"
+                width="1376"
+                height="768"
+                fetchpriority="high"
+              />
+            </picture>
+            <figcaption class="hero-caption">
+              <div>
+                <p class="hero-caption-title">アフレコ台本 × 音響紋章アーカイブ</p>
+                <p class="hero-caption-desc">
+                  各声優は肖像写真を使わず、頭文字の朱印と声域波形グラフィックで表現。代表作は公式YouTubeチャンネルが公開するPVのみを安全に埋め込み再生できます。
+                </p>
+              </div>
+              <span class="rights-check-badge">権利配慮設計</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 1: Voice Actor Directory
+         ==================================================================== -->
+    <section class="section" id="directory" aria-labelledby="directory-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">DIRECTORY · 48 FEATURED ARTISTS</p>
+            <h2 class="section-title" id="directory-heading">有名声優ディレクトリー</h2>
+            <p class="section-desc">
+              世代・区分・声質の持ち味から絞り込めます。各カードをクリックすると、詳しい経歴・音域プロフィール・公式PV埋め込み付きの代表作一覧・共演ネットワークが開きます。
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-console" role="region" aria-label="声優の絞り込み条件">
+          <div class="filter-row">
+            <div class="filter-group" id="era-filter-group" role="group" aria-label="世代フィルター">
+              <span class="filter-group-label">世代</span>
+              <button type="button" class="filter-pill is-active" data-era="all" id="filter-era-all">すべて</button>
+              <button type="button" class="filter-pill" data-era="legend" id="filter-era-legend">レジェンド・大御所</button>
+              <button type="button" class="filter-pill" data-era="veteran" id="filter-era-veteran">ベテラン・実力派</button>
+              <button type="button" class="filter-pill" data-era="star" id="filter-era-star">第一線・スター</button>
+              <button type="button" class="filter-pill" data-era="next" id="filter-era-next">注目・次世代</button>
+            </div>
+
+            <div class="filter-group" id="gender-filter-group" role="group" aria-label="区分フィルター">
+              <span class="filter-group-label">区分</span>
+              <button type="button" class="filter-pill is-active" data-gender="all" id="filter-gender-all">すべて</button>
+              <button type="button" class="filter-pill" data-gender="female" id="filter-gender-female">女性声優</button>
+              <button type="button" class="filter-pill" data-gender="male" id="filter-gender-male">男性声優</button>
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <div class="filter-group" id="voice-filter-group" role="group" aria-label="声質フィルター">
+              <span class="filter-group-label">声質</span>
+              <button type="button" class="filter-pill is-active" data-voice="all" id="filter-voice-all">すべて</button>
+              <button type="button" class="filter-pill" data-voice="少年・熱血">少年・熱血</button>
+              <button type="button" class="filter-pill" data-voice="透明・繊細">透明・繊細</button>
+              <button type="button" class="filter-pill" data-voice="低音・渋み">低音・渋み</button>
+              <button type="button" class="filter-pill" data-voice="クール・知的">クール・知的</button>
+              <button type="button" class="filter-pill" data-voice="変幻自在・多声">変幻自在・多声</button>
+              <button type="button" class="filter-pill" data-voice="艶・カリスマ">艶・カリスマ</button>
+            </div>
+
+            <div class="filter-group">
+              <label class="filter-toggle" for="pv-only-checkbox">
+                <input type="checkbox" id="pv-only-checkbox" />
+                <span>公式PV埋め込みありのみ</span>
+              </label>
+
+              <label for="sort-select" class="sr-only">並び替え</label>
+              <select id="sort-select" class="filter-select" aria-label="並び替え">
+                <option value="featured">おすすめ順</option>
+                <option value="kana">五十音順</option>
+                <option value="debut-asc">デビュー年が早い順</option>
+                <option value="debut-desc">デビュー年が新しい順</option>
+                <option value="pv-desc">公式PVリンク数が多い順</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="results-bar">
+          <div class="results-count" id="results-summary">
+            全 <strong>48</strong> 名を表示中
+          </div>
+          <button type="button" class="reset-filters-btn" id="reset-filters-btn" hidden>絞り込みをリセット</button>
+        </div>
+
+        <div class="seiyuu-grid" id="seiyuu-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Sponsor Banner: HisatorNotebook (PR)
+         ==================================================================== -->
+    <aside class="sponsor-section" id="hisator-pr-section" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-banner">
+          <div class="sponsor-logo-wrap">
+            <picture>
+              <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+              <img
+                class="sponsor-logo"
+                src="./assets/hisator-logo.png"
+                width="68"
+                height="68"
+                alt="HisatorNotebook 公式アプリアイコン"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <span class="sponsor-pr-badge">PR · 広告</span>
+          </div>
+
+          <div>
+            <p class="sponsor-eyebrow">ALL-IN-ONE AI WORKSPACE · Windows / Android</p>
+            <h2 class="sponsor-title">推し声優の出演整理・作品相関マップ・広告なし動画視聴を、1つのノートに。</h2>
+            <p class="sponsor-desc">
+              <strong>HisatorNotebook</strong> は、階層マインドマップ・自由ノート・PDF直接書き込み・Office / Markdown編集・広告非表示の集中動画プレイヤー・3大AI（ChatGPT / Gemini / Claude）＆3大 AI CLI 連携を一つにまとめた Windows / Android 向けオールインワン・ワークスペース。アニメの視聴ログや声優・作品相関図の整理にも活躍します。
+            </p>
+            <ul class="sponsor-features">
+              <li>階層マインドマップ ＆ 全体ミニマップ</li>
+              <li>広告なしの集中動画プレイヤー</li>
+              <li>2分割・4画面分割ワークスペース</li>
+              <li>PDF / Office / Markdown 直接編集</li>
+              <li>3大AI ＆ 3大 AI CLI 統合</li>
+            </ul>
+          </div>
+
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary"
+              id="ad-mid-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              HisatorNotebook 公式サイトを見る ↗
+            </a>
+            <span class="sponsor-platform-note">Windows 10/11 · Android 8.0+ · 30言語対応</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         Section 2: Works Cross-Archive & Official PV Theater
+         ==================================================================== -->
+    <section class="section section-alt" id="works-theater" aria-labelledby="theater-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">OFFICIAL PV THEATER · CROSS-ARCHIVE</p>
+            <h2 class="section-title" id="theater-heading">登場作品から巡る「公式PVシアター」</h2>
+            <p class="section-desc">
+              主要アニメ・ゲーム43作品をジャンル別に横断。各作品に出演している収録声優と役名を確認しながら、公式YouTubeチャンネルが公開するPV・予告編をその場で安全に埋め込み視聴できます。
+            </p>
+          </div>
+        </div>
+
+        <div class="theater-genre-bar" id="theater-genre-bar" role="group" aria-label="作品ジャンルフィルター"></div>
+
+        <div class="theater-layout">
+          <article class="theater-stage" id="theater-stage" aria-live="polite">
+            <div class="pv-viewport" id="theater-viewport"></div>
+            <div class="theater-details" id="theater-details"></div>
+          </article>
+
+          <div class="works-list" id="works-list" role="list" aria-label="公式PV付き登場作品一覧"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 3: Japanese Voice Acting History Timeline
+         ==================================================================== -->
+    <section class="section" id="history" aria-labelledby="history-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">CULTURAL TIMELINE · 1950s — 2026</p>
+            <h2 class="section-title" id="history-heading">日本の声優史と表現の広がり</h2>
+            <p class="section-desc">
+              洋画吹替と国産TVアニメの誕生から、世界同時配信で親しまれる現代まで。時代を象徴する声優名をクリックするとプロフィール詳細が開きます。
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-grid" id="history-timeline"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 4: Copyright & Portrait Rights Policy
+         ==================================================================== -->
+    <section class="section section-alt" id="rights-policy" aria-labelledby="policy-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">RIGHTS &amp; COMPLIANCE POLICY</p>
+            <h2 class="section-title" id="policy-heading">著作権・肖像権への配慮と情報方針</h2>
+            <p class="section-desc">
+              本サイトは声優・製作委員会・権利者への敬意を最優先とし、日本の著作権法および肖像権・パブリシティ権に抵触しない安全な設計で運営しています。
+            </p>
+          </div>
+        </div>
+
+        <div class="policy-grid">
+          <div class="policy-card">
+            <div class="policy-num">POLICY 01</div>
+            <h3 class="policy-title">人物写真・宣材写真は不使用</h3>
+            <p class="policy-desc">
+              声優ご本人の肖像権・パブリシティ権を尊重し、顔写真や事務所宣材画像の転載・直リンクは一切行いません。代わりに漢字朱印と声域波形による独自の音響紋章で表現しています。
+            </p>
+          </div>
+
+          <div class="policy-card">
+            <div class="policy-num">POLICY 02</div>
+            <h3 class="policy-title">作品静止画の無断転載なし・独自執筆</h3>
+            <p class="policy-desc">
+              アニメ・ゲームのキャラクター画像や場面写真の無断掲載、公式サイトのあらすじ・経歴の転載は行わず、公開されている事実情報をもとに独自の紹介文を執筆しています。
+            </p>
+          </div>
+
+          <div class="policy-card">
+            <div class="policy-num">POLICY 03</div>
+            <h3 class="policy-title">公式チャンネルのPVのみ埋め込み</h3>
+            <p class="policy-desc">
+              登場作品の映像紹介には、権利者・公式チャンネルが埋め込みを許可して公開している公式PV・予告編のみを選定し、YouTube公式プレイヤー（Privacy-Enhanced Mode）で再生しています。
+            </p>
+          </div>
+
+          <div class="policy-card">
+            <div class="policy-num">POLICY 04</div>
+            <h3 class="policy-title">権利帰属と最新情報への配慮</h3>
+            <p class="policy-desc">
+              掲載された作品名・キャラクター名・企業名等は各権利者の著作物または登録商標です。所属事務所や最新クレジットは変更される場合があるため、公式プロフィールへの確認リンクを併設しています。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Site Footer & Visitor Counter
+       ====================================================================== -->
+  <footer class="site-footer" id="visitor-counter-section">
+    <div class="container">
+      <div class="footer-top-grid">
+        <section class="counter-panel" aria-labelledby="counter-heading">
+          <div class="counter-head">
+            <h2 class="counter-title" id="counter-heading">サイト来客数カウンター</h2>
+            <span class="vc-status">
+              <span class="vc-status-dot" id="vc-status-dot" aria-hidden="true"></span>
+              <span id="vc-status-note">集計データを読み込み中...</span>
+            </span>
+          </div>
+
+          <div class="counter-metrics">
+            <div class="counter-box">
+              <span class="counter-box-label">累計来客数</span>
+              <span class="counter-box-value tabular" id="footer-visitor-count">---</span>
+              <span class="counter-box-unit">人</span>
+            </div>
+            <div class="counter-box">
+              <span class="counter-box-label">本日の来客数（JST）</span>
+              <span class="counter-box-value tabular" id="today-visitor-count">---</span>
+              <span class="counter-box-unit">人</span>
+            </div>
+            <div class="counter-box">
+              <span class="counter-box-label">あなたの訪問回数</span>
+              <span class="counter-box-value tabular" id="personal-visit-count">1</span>
+              <span class="counter-box-unit">回</span>
+            </div>
+          </div>
+
+          <p class="counter-footnote">
+            ※ 同一ブラウザセッション内のリロード重複カウントを防止しています。個人情報は収集せず、匿名の来客数のみを集計しています。
+          </p>
+        </section>
+
+        <aside class="footer-pr-card" id="footer-hisator-pr" aria-label="フッター広告：HisatorNotebook">
+          <div class="footer-pr-head">
+            <picture>
+              <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+              <img
+                src="./assets/hisator-logo.png"
+                alt="HisatorNotebook 公式アイコン"
+                width="44"
+                height="44"
+                class="footer-pr-icon"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <div>
+              <span class="sponsor-pr-badge">PR · 広告</span>
+              <h3 class="footer-pr-title">HisatorNotebook</h3>
+            </div>
+          </div>
+          <p class="footer-pr-desc">
+            マインドマップ・ノート・PDF書込・広告なしの集中動画プレイヤー・3大AI連携を1つに統合した Windows / Android ワークスペースアプリ。
+          </p>
+          <div>
+            <a
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+              class="btn btn-secondary"
+              id="ad-footer-cta"
+            >
+              hisator-notebook.com を見る ↗
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <div class="footer-bottom">
+        <p style="margin:0;">© 2026 日本声優名鑑 — SEIYUU ATLAS. 著作権・肖像権に配慮した非公式ファン・アーカイブです。</p>
+        <div class="footer-links">
+          <a href="#top">トップへ戻る</a>
+          <a href="#directory">声優一覧</a>
+          <a href="#works-theater">公式PVシアター</a>
+          <a href="#rights-policy">権利ポリシー</a>
+          <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook (PR)</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       Actor Profile Modal
+       ====================================================================== -->
+  <div class="modal-backdrop" id="actor-modal" role="dialog" aria-modal="true" aria-labelledby="modal-actor-name" hidden>
+    <div class="modal-dialog" id="actor-modal-dialog">
+      <div class="modal-header">
+        <div class="modal-actor-head">
+          <div class="hanko-mark modal-hanko" id="modal-actor-seal" aria-hidden="true">声</div>
+          <div>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:3px;">
+              <span class="card-track-id" id="modal-actor-track">REC-01</span>
+              <span class="era-tag" id="modal-actor-era">レジェンド・大御所</span>
+            </div>
+            <h2 class="modal-title" id="modal-actor-name">声優名</h2>
+            <p class="modal-sub" id="modal-actor-kana">ふりがな · Romaji</p>
+          </div>
+        </div>
+
+        <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="プロフィールを閉じる">✕</button>
+      </div>
+
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./counter.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
