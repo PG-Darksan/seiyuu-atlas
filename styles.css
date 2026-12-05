@@ -108,6 +108,7 @@ body.modal-open {
 
 img {
   max-width: 100%;
+  height: auto;
   display: block;
 }
 
@@ -510,6 +511,7 @@ button {
 
 .hero-frame img {
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 9;
   object-fit: cover;
 }
