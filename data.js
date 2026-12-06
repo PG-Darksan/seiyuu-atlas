@@ -43,7 +43,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       title: "名探偵コナン",
       pvTitle: "劇場版『名探偵コナン ハイウェイの堕天使』本予告",
       videoId: "ks3O4SaDqNY",
-      channel: "東宝MOVIEチャンネル",
+      channel: "【アニメ】名探偵コナン公式",
       year: "1996–",
       genre: "国民的・レジェンド",
       summary: "推理とサスペンスが軸の長寿作。TV・劇場版ともに支持が厚く、掛け合いと演技の安定感が光る"
@@ -73,7 +73,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       title: "ルパン三世 シリーズ",
       pvTitle: "アニメ『ルパン三世 PART6』第2弾PV",
       videoId: "dOs32vVuEFk",
-      channel: "TMSアニメ公式チャンネル",
+      channel: "シネマトゥデイ",
       year: "1971–",
       genre: "国民的・レジェンド",
       summary: "半世紀以上続く大泥棒の活躍劇。先代への敬意を込めつつ、新世代の声優陣が新たな魅力を吹き込む"
@@ -83,7 +83,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       title: "攻殻機動隊 シリーズ",
       pvTitle: "攻殻機動隊展 Ghost and the Shell Official Trailer",
       videoId: "fao8K6XAI7w",
-      channel: "GITSchannel（公式）",
+      channel: "Ghost in the Shell Official Channel",
       year: "1995–2026",
       genre: "サスペンス・SF",
       summary: "電脳化・義体化が進んだ近未来を描くサイバーパンクSFの代表作。重厚で落ち着いた大人の芝居が世界観を支える"
@@ -133,7 +133,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       title: "進撃の巨人",
       pvTitle: "TVアニメ『進撃の巨人』10周年プロジェクト始動PV",
       videoId: "e_6bcocXUA4",
-      channel: "ぽにきゃん-Anime PONY CANYON",
+      channel: "Attack on Titan Official",
       year: "2013–2023",
       genre: "バトル・アクション",
       summary: "壁に囲まれた人類の自由と選択を10年かけて描いた群像劇。魂を削る叫びと静かな葛藤の演技が伝説となった"
@@ -141,7 +141,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
     frieren: {
       key: "frieren",
       title: "葬送のフリーレン",
-      pvTitle: "TVアニメ『葬送のフリーレン』PV第4弾",
+      pvTitle: "TVアニメ『葬送のフリーレン』一級魔法使い試験編PV",
       videoId: "aEOyEtArBI8",
       channel: "TOHO animation チャンネル",
       year: "2023–",
@@ -241,9 +241,9 @@ window.SEIYUU_ATLAS_DATA = (function () {
     bluelock: {
       key: "bluelock",
       title: "ブルーロック",
-      pvTitle: "TVアニメ『ブルーロック』Animation MV",
+      pvTitle: "TVアニメ『ブルーロック』OP主題歌「Judgement」Animation MV",
       videoId: "chuZkvjt6_Q",
-      channel: "バンダイナムコフィルムワークス",
+      channel: "ASH DA HERO Channel",
       year: "2022–",
       genre: "バトル・アクション",
       summary: "世界一のストライカーを生むため300人の高校生FWが競い合う新感覚サッカー作。剥き出しのエゴを体現する熱演が魅力"
@@ -303,7 +303,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       title: "夏目友人帳",
       pvTitle: "アニメ『夏目友人帳』15周年記念PV",
       videoId: "UVt6Dc1otME",
-      channel: "アニプレックス チャンネル",
+      channel: "アニメ「夏目友人帳」公式",
       year: "2008–",
       genre: "ファンタジー・ドラマ",
       summary: "妖が見える少年が名を返す日々を綴る温かなあやかし譚。穏やかで優しい語り口が観る人を癒やす"
@@ -321,9 +321,9 @@ window.SEIYUU_ATLAS_DATA = (function () {
     madoka: {
       key: "madoka",
       title: "魔法少女まどか☆マギカ",
-      pvTitle: "『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』公開中PV",
+      pvTitle: "『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』コミカライズPV",
       videoId: "uP_CoibiQ08",
-      channel: "アニプレックス チャンネル",
+      channel: "きらら&FUZちゃんねる",
       year: "2011–2026",
       genre: "ファンタジー・ドラマ",
       summary: "魔法少女というジャンルの枠を覆したダークファンタジーの傑作。無垢さと過酷な宿命の対比を声の揺らぎで描き切る"
@@ -443,7 +443,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       title: "FINAL FANTASY VII REMAKE / REBIRTH",
       pvTitle: "『FINAL FANTASY VII REBIRTH』ファイナルトレーラー",
       videoId: "7jt-M7aTZv4",
-      channel: "スクウェア・エニックス公式",
+      channel: "PlayStation Japan",
       year: "2020–2024",
       genre: "ゲーム",
       summary: "不朽のRPGを最新技術で再構築する超大作プロジェクト。繊細な心情変化を捉えたフルボイス演技が物語への没入感を高める"
@@ -497,7 +497,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       voiceTypes: ["変幻自在・多声", "低音・渋み", "艶・カリスマ"],
       pitchRange: [15, 88],
       waveSeed: 23,
-      awards: ["第3回声優アワード 富山敬賞", "東京アニメアワード 声優賞"],
+      awards: ["第3回声優アワード 富山敬賞"],
       bio: "「七色の声を持つ男」の異名どおり、ハードボイルドな二枚目から動物・コメディ・洋画吹替・歌唱まで極める万能の表現者。声色だけでなく役の呼吸やリズムまで自在に塗り替える",
       works: [
         { workKey: "eva", title: "エヴァンゲリオン シリーズ", role: "加持リョウジ", year: "1995–2021", medium: "TVアニメ・劇場版", note: "軽妙さの奥に大人の哀愁と覚悟を滲ませる名演" },
@@ -524,7 +524,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       voiceTypes: ["変幻自在・多声", "クール・知的", "少年・熱血"],
       pitchRange: [38, 86],
       waveSeed: 31,
-      awards: ["アニメグランプリ声優部門 歴代最多受賞", "第1回声優アワード 歌唱賞（関連作品）"],
+      awards: ["アニメグランプリ声優部門 歴代最多受賞"],
       bio: "1990年代の第三次声優ブームを象徴し、声優のアーティスト活動・ラジオ文化を切り拓いた先駆者。無感情な少女から快活な魔道士、知的なクール役まで声の輪郭を変える",
       works: [
         { workKey: "eva", title: "エヴァンゲリオン シリーズ", role: "綾波レイ", year: "1995–2021", medium: "TVアニメ・劇場版", note: "静謐な声の抑制で“無口系ヒロイン”の原型を築いた歴史的名演" },
@@ -578,7 +578,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       voiceTypes: ["低音・渋み", "少年・熱血", "変幻自在・多声"],
       pitchRange: [22, 68],
       waveSeed: 41,
-      awards: ["第12回声優アワード 功労賞", "声優育成・教育界でも顕著な貢献"],
+      awards: ["第18回声優アワード 功労賞", "声優育成・教育界でも顕著な貢献"],
       bio: "軽妙な三枚目から孤高の戦士、冷徹な悪役まで自在にこなす大ベテラン。鋭さと艶を兼ね備えた独特の声質で、半世紀にわたり少年漫画アニメの名シーンを支える",
       works: [
         { workKey: "dragonball", title: "ドラゴンボール シリーズ", role: "ピッコロ", year: "1988–", medium: "TVアニメ・劇場版", note: "冷徹な魔族から誇り高き師匠への変化を重厚に表現" },
@@ -632,7 +632,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       voiceTypes: ["少年・熱血", "クール・知的"],
       pitchRange: [42, 78],
       waveSeed: 61,
-      awards: ["第10回声優アワード 特別賞（関連作品）", "音楽ユニットTWO-MIXボーカル"],
+      awards: ["音楽ユニットTWO-MIXボーカル"],
       bio: "明晰な滑舌と芯の通ったアルトボイスで、理知的な少年役から健気なヒロインまで演じ分ける実力派。長寿国民的アニメの座長を30年以上牽引する",
       works: [
         { workKey: "conan", title: "名探偵コナン", role: "江戸川コナン", year: "1996–", medium: "TVアニメ・劇場版", note: "子どもの愛嬌と名探偵の鋭い推理口調を切り替える" },
@@ -845,7 +845,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       era: "veteran",
       debutYear: 1996,
       debutLabel: "1996年",
-      agency: "インテンション",
+      agency: "インテンション（2023年3月退所）",
       birthplace: "愛知県",
       voiceTypes: ["クール・知的", "艶・カリスマ", "透明・繊細"],
       pitchRange: [26, 68],
@@ -1257,7 +1257,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       voiceTypes: ["少年・熱血", "変幻自在・多声"],
       pitchRange: [34, 78],
       waveSeed: 173,
-      awards: ["第6回新人男優賞 / 第10回声優アワード 主演男優賞", "ギネス世界記録（スマホRPG単一声優セリフ数）"],
+      awards: ["第6回新人男優賞 / 第10回声優アワード 主演男優賞"],
       bio: "王道バトル主人公の芯の強さと、リミッターを外したような怪演・激情芝居の振れ幅で存在感を放つ実力派。一作ごとに体当たりで役を掘り下げるストイックな姿勢が高く評価される",
       works: [
         { workKey: "sao", title: "ソードアート・オンライン", role: "キリト（桐ヶ谷和人）", year: "2012–", medium: "TVアニメ・劇場版", note: "黒の剣士のクールさと仲間を守る熱意で世界的ブレイク" },
@@ -1419,7 +1419,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       voiceTypes: ["透明・繊細", "艶・カリスマ", "変幻自在・多声"],
       pitchRange: [48, 92],
       waveSeed: 199,
-      awards: ["第10回声優アワード 新人女優賞", "第16回パーソナリティ賞"],
+      awards: ["第10回声優アワード 新人女優賞", "第16回助演女優賞"],
       bio: "眩しい華やかさと、ふとした瞬間に胸を刺す繊細な本音の表現を併せ持つ現代屈指のヒロイン声優。爆笑を誘う全力の掛け合いから伝説的アイドルの光と影まで鮮烈に演じ切る",
       works: [
         { workKey: "oshinoko", title: "【推しの子】", role: "アイ（星野アイ）", year: "2023", medium: "TVアニメ", note: "完璧なアイドルの輝きと愛を知りたい切実さで世界中を震わせた" },
