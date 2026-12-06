@@ -230,7 +230,7 @@
     if (actors.length === 0) {
       grid.innerHTML = `
         <div class="empty-state">
-          <p>条件に一致する声優が見つかりませんでした。キーワードや絞り込み条件を変更してみてください。</p>
+          <p>条件に一致する声優がいない。キーワードや絞り込み条件を変更</p>
           <button type="button" class="btn btn-secondary" id="empty-reset-btn">すべての条件をリセット</button>
         </div>
       `;
@@ -393,7 +393,7 @@
       <p class="theater-cast-heading">この作品に出演する収録声優（クリックで詳細プロフィールへ）</p>
       <div class="theater-cast-list">${castHtml}</div>
       <p class="embed-legal-note">
-        <span>※ 動画の著作権は各製作委員会・権利者に帰属します。公式が埋め込み公開している映像のみを再生しています。</span>
+        <span>※ 動画の著作権は各製作委員会・権利者に帰属。公式が埋め込み公開している映像のみ再生</span>
         <a href="${ytWatchUrl(pv.videoId)}" target="_blank" rel="noopener noreferrer">YouTube公式動画を開く ↗</a>
       </p>
     `;

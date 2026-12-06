@@ -26,7 +26,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "東映アニメーション公式YouTubeチャンネル",
       year: "1986–2025",
       genre: "国民的・レジェンド",
-      summary: "鳥山明原作の国民的バトル冒険アニメ。世代を超えて世界中で親しまれ、歴代名声優の熱演が作品の魂を形づくっている。"
+      summary: "鳥山明原作の国民的バトル冒険アニメ。世代を超えて世界中で親しまれ、歴代の名声優が作品を支える"
     },
     onepiece: {
       key: "onepiece",
@@ -36,7 +36,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "ONE PIECE公式YouTubeチャンネル",
       year: "1999–",
       genre: "国民的・レジェンド",
-      summary: "海賊王を目指す壮大な海洋冒険譚。ベテランから実力派まで日本声優界の層の厚さを象徴する長期シリーズ。"
+      summary: "海賊王を目指す海洋冒険譚。ベテランから実力派まで声優界の層の厚さを象徴する長期シリーズ"
     },
     conan: {
       key: "conan",
@@ -46,7 +46,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "東宝MOVIEチャンネル",
       year: "1996–",
       genre: "国民的・レジェンド",
-      summary: "推理とサスペンスを軸にTVシリーズ・劇場版ともに絶大な支持を集める長寿作。掛け合いの妙と演技の安定感が光る。"
+      summary: "推理とサスペンスが軸の長寿作。TV・劇場版ともに支持が厚く、掛け合いと演技の安定感が光る"
     },
     eva: {
       key: "eva",
@@ -56,7 +56,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "株式会社カラー khara inc.official",
       year: "1995–2021",
       genre: "サスペンス・SF",
-      summary: "1990年代以降のアニメ表現と声優観を一変させた金字塔。繊細な心理描写を声の息遣いで支える名演が刻まれている。"
+      summary: "1990年代以降のアニメ表現と声優観を変えた金字塔。繊細な心理描写を声の息遣いで支える名演"
     },
     ranma: {
       key: "ranma",
@@ -66,7 +66,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "MAPPA CHANNEL",
       year: "1989 / 2024–",
       genre: "国民的・レジェンド",
-      summary: "高橋留美子原作の格闘ラブコメ名作。完全新作アニメでもオリジナル世代のレジェンド声優陣が集結し話題を呼んだ。"
+      summary: "高橋留美子原作の格闘ラブコメ。完全新作アニメでもオリジナル世代のレジェンド声優陣が集結し話題になった"
     },
     lupin: {
       key: "lupin",
@@ -76,7 +76,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "TMSアニメ公式チャンネル",
       year: "1971–",
       genre: "国民的・レジェンド",
-      summary: "半世紀以上にわたり受け継がれる大泥棒の活躍劇。先代への敬意を込めつつ新世代の声優陣が新たな魅力を吹き込む。"
+      summary: "半世紀以上続く大泥棒の活躍劇。先代への敬意を込めつつ、新世代の声優陣が新たな魅力を吹き込む"
     },
     gits: {
       key: "gits",
@@ -86,7 +86,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "GITSchannel（公式）",
       year: "1995–2026",
       genre: "サスペンス・SF",
-      summary: "電脳化と義体化が進んだ近未来を描くサイバーパンクSFの代表作。重厚で落ち着いた大人の芝居が世界観を支える。"
+      summary: "電脳化・義体化が進んだ近未来を描くサイバーパンクSFの代表作。重厚で落ち着いた大人の芝居が世界観を支える"
     },
     urusei: {
       key: "urusei",
@@ -96,7 +96,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "フジテレビアニメ公式（ノイタミナ）",
       year: "1981 / 2022–2024",
       genre: "国民的・レジェンド",
-      summary: "昭和アニメの伝説的ラブコメディが令和に再アニメ化。新旧キャストの共演が声優ファンにとっても大きな見どころとなった。"
+      summary: "昭和アニメの伝説的ラブコメが令和に再アニメ化。新旧キャストの共演が見どころ"
     },
     sailormoon: {
       key: "sailormoon",
@@ -106,7 +106,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "セーラームーン公式 / 東映アニメーション",
       year: "1992–2023",
       genre: "国民的・レジェンド",
-      summary: "変身ヒロイン像を確立し世界へ羽ばたいた名作。凛とした決意と等身大の明るさを併せ持つ声の表現が世代を超えて愛される。"
+      summary: "変身ヒロイン像を確立し世界へ広がった名作。凛とした決意と等身大の明るさを併せ持つ声が世代を超えて愛される"
     },
     kimetsu: {
       key: "kimetsu",
@@ -116,7 +116,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "アニプレックス チャンネル",
       year: "2019–",
       genre: "バトル・アクション",
-      summary: "大正時代を舞台に鬼と剣士たちの想いが交錯する大ヒット作。若手から大ベテランまで屈指の実力派声優が総結集している。"
+      summary: "大正時代を舞台に鬼と剣士たちの想いが交錯する大ヒット作。若手から大ベテランまで実力派声優が結集"
     },
     jujutsu: {
       key: "jujutsu",
@@ -126,7 +126,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "TOHO animation チャンネル",
       year: "2020–",
       genre: "バトル・アクション",
-      summary: "人間の負の感情から生まれる呪いを巡るダークファンタジー。緩急自在な会話劇と緊迫感あふれる戦闘芝居が際立つ。"
+      summary: "人間の負の感情から生まれる呪いを巡るダークファンタジー。緩急自在の会話劇と緊迫した戦闘芝居が際立つ"
     },
     shingeki: {
       key: "shingeki",
@@ -136,7 +136,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "ぽにきゃん-Anime PONY CANYON",
       year: "2013–2023",
       genre: "バトル・アクション",
-      summary: "壁に囲まれた人類の自由と選択を10年かけて描き切った壮大な群像劇。魂を削るような叫びと静かな葛藤の演技が伝説となった。"
+      summary: "壁に囲まれた人類の自由と選択を10年かけて描いた群像劇。魂を削る叫びと静かな葛藤の演技が伝説となった"
     },
     frieren: {
       key: "frieren",
@@ -146,7 +146,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "TOHO animation チャンネル",
       year: "2023–",
       genre: "ファンタジー・ドラマ",
-      summary: "魔王討伐後の世界を旅しながら人を知る後日譚ファンタジー。余白と静けさを活かした繊細な声のトーンが深い余韻を残す。"
+      summary: "魔王討伐後の世界を旅しながら人を知る後日譚ファンタジー。余白と静けさを活かした繊細な声のトーンが余韻を残す"
     },
     spyfamily: {
       key: "spyfamily",
@@ -156,7 +156,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "TOHO animation チャンネル",
       year: "2022–",
       genre: "学園・青春・コメディ",
-      summary: "凄腕スパイ・殺し屋・超能力者の仮初めの家族が織りなすホームコメディ。三者三様の声のコントラストとテンポが絶品。"
+      summary: "凄腕スパイ・殺し屋・超能力者の仮初めの家族が織りなすホームコメディ。三者三様の声のコントラストとテンポが絶品"
     },
     kusuriya: {
       key: "kusuriya",
@@ -166,7 +166,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "TOHO animation チャンネル",
       year: "2023–",
       genre: "ファンタジー・ドラマ",
-      summary: "後宮を舞台に薬師の少女が不可解な事件を解き明かす中華風ミステリー。達観した語り口と好奇心の切り替えが癖になる。"
+      summary: "後宮を舞台に薬師の少女が事件を解き明かす中華風ミステリー。達観した語り口と好奇心の切り替えが癖になる"
     },
     chainsaw: {
       key: "chainsaw",
@@ -176,7 +176,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "MAPPA CHANNEL",
       year: "2022–",
       genre: "バトル・アクション",
-      summary: "悪魔と契約した少年の破天荒かつ切実な戦いを映画的演出で描く話題作。生々しい息遣いと自然体の台詞回しが特徴。"
+      summary: "悪魔と契約した少年の破天荒で切実な戦いを映画的演出で描く話題作。生々しい息遣いと自然体の台詞回しが特徴"
     },
     oshinoko: {
       key: "oshinoko",
@@ -186,7 +186,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "TVアニメ【推しの子】公式チャンネル",
       year: "2023–",
       genre: "サスペンス・SF",
-      summary: "芸能界の光と影をミステリー仕立てで描く社会現象的ヒット作。輝きと危うさを往復する濃密な芝居が視聴者を惹きつけた。"
+      summary: "芸能界の光と影をミステリー仕立てで描く社会現象的ヒット作。輝きと危うさを往復する濃密な芝居が視聴者を惹きつけた"
     },
     heroaca: {
       key: "heroaca",
@@ -196,7 +196,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "TOHO animation チャンネル",
       year: "2016–2026",
       genre: "バトル・アクション",
-      summary: "“個性”を持つヒーローたちの成長と継承を描く王道少年アクション。多彩なキャラクターを個性豊かな声優陣が彩る。"
+      summary: "“個性”を持つヒーローたちの成長と継承を描く王道少年アクション。多彩なキャラクターを個性豊かな声優陣が彩る"
     },
     haikyu: {
       key: "haikyu",
@@ -206,7 +206,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "TOHO animation チャンネル",
       year: "2014–",
       genre: "学園・青春・コメディ",
-      summary: "高校バレーボールの熱量とチームワークを鮮烈に描いたスポーツアニメの金字塔。コート上の掛け合いと緊迫感がリアルに響く。"
+      summary: "高校バレーボールの熱量とチームワークを描いたスポーツアニメの金字塔。コート上の掛け合いと緊迫感がリアル"
     },
     dandadan: {
       key: "dandadan",
@@ -216,7 +216,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "MBS Animation 公式チャンネル",
       year: "2024–",
       genre: "バトル・アクション",
-      summary: "オカルトと青春ラブコメが疾走感満点に融合した怪作。ハイテンポな掛け合いと振り切った感情表現が痛快。"
+      summary: "オカルトと青春ラブコメが疾走感たっぷりに融合した怪作。ハイテンポな掛け合いと振り切った感情表現が痛快"
     },
     lycoris: {
       key: "lycoris",
@@ -226,7 +226,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "アニプレックス チャンネル",
       year: "2022–",
       genre: "バトル・アクション",
-      summary: "喫茶店を拠点に治安を守る少女バディのオリジナル作品。弾むような日常会話とシリアスな銃撃戦のギャップが人気を博した。"
+      summary: "喫茶店を拠点に治安を守る少女バディのオリジナル作品。弾む日常会話とシリアスな銃撃戦のギャップが人気"
     },
     gintama: {
       key: "gintama",
@@ -236,7 +236,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "BN Pictures 公式チャンネル",
       year: "2006–",
       genre: "学園・青春・コメディ",
-      summary: "SF時代劇コメディと熱い人情劇を自在に行き来する唯一無二の人気作。声優陣の圧倒的な掛け合いとアドリブ力が語り草。"
+      summary: "SF時代劇コメディと熱い人情劇を行き来する唯一無二の人気作。声優陣の掛け合いとアドリブ力が語り草"
     },
     bluelock: {
       key: "bluelock",
@@ -246,7 +246,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "バンダイナムコフィルムワークス",
       year: "2022–",
       genre: "バトル・アクション",
-      summary: "世界一のストライカーを生み出すため300人の高校生FWが競い合う新感覚サッカー作。剥き出しのエゴを体現する熱い演技が魅力。"
+      summary: "世界一のストライカーを生むため300人の高校生FWが競い合う新感覚サッカー作。剥き出しのエゴを体現する熱演が魅力"
     },
     rezero: {
       key: "rezero",
@@ -256,7 +256,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "KADOKAWAanime",
       year: "2016–",
       genre: "ファンタジー・ドラマ",
-      summary: "「死に戻り」の運命に抗う異世界サスペンスファンタジー。極限状態での感情の爆発や長台詞の掛け合いが圧巻。"
+      summary: "「死に戻り」の運命に抗う異世界サスペンスファンタジー。極限状態での感情の爆発や長台詞の掛け合いが圧巻"
     },
     gwitch: {
       key: "gwitch",
@@ -266,7 +266,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "ガンダムチャンネル",
       year: "2022–2023",
       genre: "サスペンス・SF",
-      summary: "学園を舞台に新たな世代のガンダム像を切り拓いた話題作。純朴さと不穏さが交差する繊細な芝居が高く評価された。"
+      summary: "学園を舞台に新世代のガンダム像を切り拓いた話題作。純朴さと不穏さが交差する繊細な芝居が高く評価された"
     },
     mashle: {
       key: "mashle",
@@ -276,7 +276,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "アニプレックス チャンネル",
       year: "2023–",
       genre: "学園・青春・コメディ",
-      summary: "魔法界の常識を鍛え上げた筋力で突破するアブノーマル魔法ファンタジー。淡々としたシュールさと豪快なノリの対比が魅力。"
+      summary: "魔法界の常識を鍛えた筋力で突破するアブノーマル魔法ファンタジー。淡々としたシュールさと豪快なノリの対比が魅力"
     },
     sao: {
       key: "sao",
@@ -286,7 +286,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "アニプレックス チャンネル",
       year: "2012–",
       genre: "サスペンス・SF",
-      summary: "VRMMORPGの世界を舞台にした仮想現実アクションの先駆け。緊迫感ある剣戟と仲間との絆を彩る熱演が長く支持されている。"
+      summary: "VRMMORPGの世界を舞台にした仮想現実アクションの先駆け。緊迫の剣戟と仲間との絆を彩る熱演が長く支持される"
     },
     jojo_so: {
       key: "jojo_so",
@@ -296,7 +296,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "Warner Bros. Japan Anime",
       year: "2012–",
       genre: "バトル・アクション",
-      summary: "ジョースター家の宿命を描く独特の美学と頭脳戦のシリーズ。決め台詞の説得力と濃厚な存在感で声優の力量が際立つ。"
+      summary: "ジョースター家の宿命を描く、独特の美学と頭脳戦のシリーズ。決め台詞の説得力と濃厚な存在感で声優の力量が際立つ"
     },
     natsume: {
       key: "natsume",
@@ -306,7 +306,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "アニプレックス チャンネル",
       year: "2008–",
       genre: "ファンタジー・ドラマ",
-      summary: "妖が見える少年が名を返す日々を綴る温かなあやかし譚。穏やかで優しさを湛えた語り口が観る人の心を癒やす。"
+      summary: "妖が見える少年が名を返す日々を綴る温かなあやかし譚。穏やかで優しい語り口が観る人を癒やす"
     },
     monogatari: {
       key: "monogatari",
@@ -316,7 +316,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "アニプレックス チャンネル",
       year: "2009–",
       genre: "ファンタジー・ドラマ",
-      summary: "西尾維新の言葉遊びと怪異譚を独創的映像で描くシリーズ。膨大な台詞量を軽快かつ立体的に操る声優陣の技量が光る。"
+      summary: "西尾維新の言葉遊びと怪異譚を独創的な映像で描くシリーズ。膨大な台詞を軽快かつ立体的に操る声優陣の技量が光る"
     },
     madoka: {
       key: "madoka",
@@ -326,7 +326,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "アニプレックス チャンネル",
       year: "2011–2026",
       genre: "ファンタジー・ドラマ",
-      summary: "魔法少女というジャンルの枠を覆したダークファンタジーの傑作。無垢さと過酷な宿命の対比を声の揺らぎで描き切る。"
+      summary: "魔法少女というジャンルの枠を覆したダークファンタジーの傑作。無垢さと過酷な宿命の対比を声の揺らぎで描き切る"
     },
     geass: {
       key: "geass",
@@ -336,7 +336,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "バンダイナムコフィルムワークス",
       year: "2006–",
       genre: "サスペンス・SF",
-      summary: "絶対遵守の力「ギアス」を手にした少年の反逆劇。演劇的な大仰さと内面の脆さを両立させた名演が今なお語り継がれる。"
+      summary: "絶対遵守の力「ギアス」を手にした少年の反逆劇。演劇的な大仰さと内面の脆さを両立した名演が今も語り継がれる"
     },
     gotoubun: {
       key: "gotoubun",
@@ -346,7 +346,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "TBSアニメ公式",
       year: "2019–",
       genre: "学園・青春・コメディ",
-      summary: "個性豊かな五つ子と家庭教師の青春ラブコメディ。人気女性声優5名の華やかなアンサンブルと掛け合いが最大の魅力。"
+      summary: "個性豊かな五つ子と家庭教師の青春ラブコメ。人気女性声優5名の華やかなアンサンブルと掛け合いが最大の魅力"
     },
     eupho: {
       key: "eupho",
@@ -356,7 +356,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "KyoaniChannel（京都アニメーション公式）",
       year: "2015–2026",
       genre: "学園・青春・コメディ",
-      summary: "高校吹奏楽部の全国大会へ向けた葛藤と情熱を緻密に描く青春群像劇。等身大の息遣いと凛とした芯の強さが胸を打つ。"
+      summary: "高校吹奏楽部の全国大会へ向けた葛藤と情熱を緻密に描く青春群像劇。等身大の息遣いと凛とした芯の強さが胸を打つ"
     },
     bungo: {
       key: "bungo",
@@ -366,7 +366,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "KADOKAWAanime",
       year: "2016–",
       genre: "バトル・アクション",
-      summary: "文豪の名を冠する異能力者たちがヨコハマを舞台に激突するアクション作。飄々とした軽みと底知れない凄みの演じ分けが見事。"
+      summary: "文豪の名を冠する異能力者たちがヨコハマで激突するアクション作。飄々とした軽みと底知れない凄みの演じ分けが見事"
     },
     kamuy: {
       key: "kamuy",
@@ -376,7 +376,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "NBCUniversal Anime/Music",
       year: "2018–",
       genre: "バトル・アクション",
-      summary: "明治末期の北海道を舞台に埋蔵金を巡るサバイバル冒険活劇。強烈な個性を持つ登場人物を実力派声優が圧倒的密度で演じる。"
+      summary: "明治末期の北海道で埋蔵金を巡るサバイバル冒険活劇。強烈な個性の登場人物を実力派声優が圧倒的な密度で演じる"
     },
     bleach: {
       key: "bleach",
@@ -386,7 +386,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "アニプレックス チャンネル",
       year: "2004–2026",
       genre: "バトル・アクション",
-      summary: "死神たちの誇りと因縁を描くスタイリッシュバトルアクション。名台詞の数々を重厚かつ鋭利な声の演出が彩る。"
+      summary: "死神たちの誇りと因縁を描くスタイリッシュなバトルアクション。名台詞の数々を重厚で鋭い声が彩る"
     },
     psychopass: {
       key: "psychopass",
@@ -396,7 +396,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "フジテレビアニメ公式チャンネル",
       year: "2012–",
       genre: "サスペンス・SF",
-      summary: "人間の心理状態が数値化される近未来の刑事ドラマ。静謐で緊張感ある会話劇と倫理的葛藤が実力派の芝居で深まる。"
+      summary: "人間の心理状態が数値化される近未来の刑事ドラマ。静謐で緊張感ある会話劇と倫理的葛藤が実力派の芝居で深まる"
     },
     konosuba: {
       key: "konosuba",
@@ -406,7 +406,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "KADOKAWAanime",
       year: "2016–",
       genre: "学園・青春・コメディ",
-      summary: "クセの強い冒険者パーティが騒動を巻き起こす異世界コメディの金字塔。高速の掛け合いと全力のコミカル演技が弾ける。"
+      summary: "クセの強い冒険者パーティが騒動を起こす異世界コメディの金字塔。高速の掛け合いと全力のコミカル演技が弾ける"
     },
     kuroshitsuji: {
       key: "kuroshitsuji",
@@ -416,7 +416,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "アニプレックス チャンネル",
       year: "2008–",
       genre: "ファンタジー・ドラマ",
-      summary: "19世紀英国の裏社会を舞台に主従の契約を描くゴシックミステリー。気品と皮肉を湛えた台詞回しが作品世界を際立たせる。"
+      summary: "19世紀英国の裏社会を舞台に主従の契約を描くゴシックミステリー。気品と皮肉を湛えた台詞回しが作品世界を際立たせる"
     },
     gochiusa: {
       key: "gochiusa",
@@ -426,7 +426,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "NBCUniversal Anime/Music",
       year: "2014–",
       genre: "学園・青春・コメディ",
-      summary: "木組みの街の喫茶店を舞台にした心温まる日常アニメ。柔らかな声のハーモニーが多くのファンに愛され続けている。"
+      summary: "木組みの街の喫茶店を舞台にした日常アニメ。柔らかな声のハーモニーが多くのファンに愛され続けている"
     },
     persona5: {
       key: "persona5",
@@ -436,7 +436,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "atlustube（アトラス公式）",
       year: "2016 / 2019",
       genre: "ゲーム",
-      summary: "現代東京を舞台に心の怪盗団が活躍するジュブナイルRPG。スタイリッシュな演出と豪華声優陣の熱演が世界的高評価を得た。"
+      summary: "現代東京を舞台に心の怪盗団が活躍するジュブナイルRPG。スタイリッシュな演出と豪華声優陣の熱演が世界的に高評価"
     },
     ff7: {
       key: "ff7",
@@ -446,7 +446,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       channel: "スクウェア・エニックス公式",
       year: "2020–2024",
       genre: "ゲーム",
-      summary: "不朽のRPGを最新技術で再構築する超大作プロジェクト。繊細な心情変化を捉えたフルボイス演技が物語に圧倒的没入感を与える。"
+      summary: "不朽のRPGを最新技術で再構築する超大作プロジェクト。繊細な心情変化を捉えたフルボイス演技が物語への没入感を高める"
     }
   };
 
@@ -471,9 +471,9 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [48, 86],
       waveSeed: 11,
       awards: ["第7回声優アワード 功労賞", "文化功労者（2025年）", "ギネス世界記録認定"],
-      bio: "日本の少年主人公ボイスの原点にして頂点。真っ直ぐなエネルギーと圧倒的な声量で、『ドラゴンボール』では孫悟空・悟飯・悟天の三世代を一人で鮮やかに演じ分ける唯一無二の表現力を誇る。",
+      bio: "日本の少年主人公ボイスの原点にして頂点。真っ直ぐなエネルギーと圧倒的な声量で、『ドラゴンボール』では孫悟空・悟飯・悟天の三世代を一人で演じ分ける",
       works: [
-        { workKey: "dragonball", title: "ドラゴンボール シリーズ", role: "孫悟空 / 孫悟飯 / 孫悟天", year: "1986–", medium: "TVアニメ・劇場版", note: "40年近くにわたり親子三世代を演じ分ける国民的代表作" },
+        { workKey: "dragonball", title: "ドラゴンボール シリーズ", role: "孫悟空 / 孫悟飯 / 孫悟天", year: "1986–", medium: "TVアニメ・劇場版", note: "40年近く親子三世代を演じ分ける国民的代表作" },
         { workKey: null, title: "ゲゲゲの鬼太郎（第1・2作）", role: "鬼太郎", year: "1968–", medium: "TVアニメ", note: "初代鬼太郎として怪奇と優しさが同居する声像を確立" },
         { workKey: null, title: "銀河鉄道999", role: "星野鉄郎", year: "1978", medium: "TVアニメ・劇場版", note: "夢と哀愁を抱く少年の旅情を瑞々しく体現" },
         { workKey: "onepiece", title: "ONE PIECE", role: "Dr.くれは", year: "2001–", medium: "TVアニメ", note: "破天荒さと深い愛情を併せ持つ名バイプレイヤーとして存在感を発揮" },
@@ -498,7 +498,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [15, 88],
       waveSeed: 23,
       awards: ["第3回声優アワード 富山敬賞", "東京アニメアワード 声優賞"],
-      bio: "「七色の声を持つ男」の異名そのままに、ハードボイルドな二枚目から動物・コメディ・洋画吹替・歌唱まで極める万能の表現者。声色だけでなく役の呼吸やリズムまで自在に塗り替える。",
+      bio: "「七色の声を持つ男」の異名どおり、ハードボイルドな二枚目から動物・コメディ・洋画吹替・歌唱まで極める万能の表現者。声色だけでなく役の呼吸やリズムまで自在に塗り替える",
       works: [
         { workKey: "eva", title: "エヴァンゲリオン シリーズ", role: "加持リョウジ", year: "1995–2021", medium: "TVアニメ・劇場版", note: "軽妙さの奥に大人の哀愁と覚悟を滲ませる名演" },
         { workKey: "lupin", title: "ルパン三世 シリーズ", role: "銭形幸一（2代目）", year: "2011–", medium: "TVアニメ・劇場版", note: "先代の魂を受け継ぎつつ熱血と哀愁を更新した名警部役" },
@@ -525,7 +525,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [38, 86],
       waveSeed: 31,
       awards: ["アニメグランプリ声優部門 歴代最多受賞", "第1回声優アワード 歌唱賞（関連作品）"],
-      bio: "1990年代の第三次声優ブームを象徴し、声優のアーティスト活動・ラジオ文化を切り拓いた先駆者。無感情な少女から快活な魔道士、知的なクール役まで声の輪郭を鮮やかに変える。",
+      bio: "1990年代の第三次声優ブームを象徴し、声優のアーティスト活動・ラジオ文化を切り拓いた先駆者。無感情な少女から快活な魔道士、知的なクール役まで声の輪郭を変える",
       works: [
         { workKey: "eva", title: "エヴァンゲリオン シリーズ", role: "綾波レイ", year: "1995–2021", medium: "TVアニメ・劇場版", note: "静謐な声の抑制で“無口系ヒロイン”の原型を築いた歴史的名演" },
         { workKey: "conan", title: "名探偵コナン", role: "灰原哀", year: "1999–", medium: "TVアニメ・劇場版", note: "知性と脆さ、皮肉なユーモアが溶け合う長年愛される人気役" },
@@ -552,11 +552,11 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [44, 82],
       waveSeed: 17,
       awards: ["第5回声優アワード 高橋和枝賞", "第7回声優アワード キッズファミリー賞"],
-      bio: "舞台演劇で培った確かな発声と太陽のような明るさで、数々の国民的少年キャラクターに命を吹き込んできた名優。直球の熱さとコミカルな間合いの巧みさは世代を超えて愛される。",
+      bio: "舞台演劇で培った発声と太陽のような明るさで、数々の国民的少年キャラクターに命を吹き込んできた名優。直球の熱さとコミカルな間合いの巧みさは世代を超えて愛される",
       works: [
         { workKey: "onepiece", title: "ONE PIECE", role: "モンキー・D・ルフィ", year: "1999–", medium: "TVアニメ・劇場版", note: "「海賊王に俺はなる」の一声で時代を象徴する主人公像を確立" },
         { workKey: "dragonball", title: "ドラゴンボール シリーズ", role: "クリリン / ヤジロベー", year: "1986–", medium: "TVアニメ・劇場版", note: "悟空の無二の親友として愛嬌と勇気を体現" },
-        { workKey: "dandadan", title: "ダンダダン", role: "ターボババア", year: "2024–", medium: "TVアニメ", note: "怪異の凄みと破天荒なコミカルさを炸裂させ新世代ファンも魅了" },
+        { workKey: "dandadan", title: "ダンダダン", role: "ターボババア", year: "2024–", medium: "TVアニメ", note: "怪異の凄みと破天荒なコミカルさで新世代ファンも魅了" },
         { workKey: null, title: "天空の城ラピュタ", role: "パズー", year: "1986", medium: "劇場アニメ", note: "ひたむきで誠実な少年の輝きを刻んだスタジオジブリ名作" },
         { workKey: null, title: "忍たま乱太郎", role: "摂津のきり丸", year: "1993–", medium: "TVアニメ", note: "ちゃっかり者で情に厚い名キャラクターを30年以上継続" }
       ]
@@ -579,10 +579,10 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [22, 68],
       waveSeed: 41,
       awards: ["第12回声優アワード 功労賞", "声優育成・教育界でも顕著な貢献"],
-      bio: "軽妙な三枚目から孤高の戦士、冷徹な悪役まで自在にこなす大ベテラン。鋭さと艶を兼ね備えた独特の声質は、半世紀にわたり少年漫画アニメの名シーンを支え続けている。",
+      bio: "軽妙な三枚目から孤高の戦士、冷徹な悪役まで自在にこなす大ベテラン。鋭さと艶を兼ね備えた独特の声質で、半世紀にわたり少年漫画アニメの名シーンを支える",
       works: [
         { workKey: "dragonball", title: "ドラゴンボール シリーズ", role: "ピッコロ", year: "1988–", medium: "TVアニメ・劇場版", note: "冷徹な魔族から誇り高き師匠への変化を重厚に表現" },
-        { workKey: "urusei", title: "うる星やつら", role: "諸星あたる（1981） / あたるの父（2022）", year: "1981 / 2022", medium: "TVアニメ", note: "昭和版の初代あたるから令和版の父役へ見事なバトンを繋いだ" },
+        { workKey: "urusei", title: "うる星やつら", role: "諸星あたる（1981） / あたるの父（2022）", year: "1981 / 2022", medium: "TVアニメ", note: "昭和版の初代あたるから令和版の父役へバトンを繋いだ" },
         { workKey: "onepiece", title: "ONE PIECE", role: "ポートガス・D・エース", year: "2001–", medium: "TVアニメ", note: "弟を想う兄の誇りと温もりを焼き付けた屈指の人気役" },
         { workKey: "kimetsu", title: "鬼滅の刃", role: "半天狗", year: "2023", medium: "TVアニメ", note: "怯えと狡猾さが渦巻く上弦の鬼を圧巻の怪演で表現" },
         { workKey: null, title: "機動戦士ガンダム", role: "カイ・シデン", year: "1979", medium: "TVアニメ", note: "皮肉屋ながら人間味あふれる名脇役としてアニメ史に残る" }
@@ -606,7 +606,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [8, 44],
       waveSeed: 53,
       awards: ["第9回声優アワード 富山敬賞", "日本俳優連合・洋画吹替でも第一人者"],
-      bio: "日本を代表する重厚な低音バリトン。腹の底に響く深みと品格を備え、歴戦の軍人・孤高の医師・巨悪のカリスマから洋画の名優吹替、重厚なドキュメンタリーナレーションまで揺るぎない説得力を放つ。",
+      bio: "日本を代表する重厚な低音バリトン。腹の底に響く深みと品格を備え、歴戦の軍人・孤高の医師・巨悪のカリスマから洋画の名優吹替、ドキュメンタリーナレーションまで説得力を放つ",
       works: [
         { workKey: "gits", title: "攻殻機動隊 シリーズ", role: "バトー", year: "1995–", medium: "劇場版・TVアニメ", note: "無骨さの奥に相棒への深い情義を秘めた名相棒役" },
         { workKey: "onepiece", title: "ONE PIECE", role: "マーシャル・D・ティーチ（黒ひげ）", year: "2003–", medium: "TVアニメ", note: "豪胆な笑い声と底知れない野心で圧倒的な威圧感を演出" },
@@ -633,12 +633,12 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [42, 78],
       waveSeed: 61,
       awards: ["第10回声優アワード 特別賞（関連作品）", "音楽ユニットTWO-MIXボーカル"],
-      bio: "明晰な滑舌と芯の通ったアルトボイスで、理知的な少年役から健気なヒロインまで鮮やかに演じ分ける実力派。長寿国民的アニメの座長を30年以上牽引する揺るぎない存在感を持つ。",
+      bio: "明晰な滑舌と芯の通ったアルトボイスで、理知的な少年役から健気なヒロインまで演じ分ける実力派。長寿国民的アニメの座長を30年以上牽引する",
       works: [
-        { workKey: "conan", title: "名探偵コナン", role: "江戸川コナン", year: "1996–", medium: "TVアニメ・劇場版", note: "子どもの愛嬌と名探偵の鋭い推理口調を自在に切り替える" },
+        { workKey: "conan", title: "名探偵コナン", role: "江戸川コナン", year: "1996–", medium: "TVアニメ・劇場版", note: "子どもの愛嬌と名探偵の鋭い推理口調を切り替える" },
         { workKey: "ranma", title: "らんま1/2", role: "天道なびき", year: "1989 / 2024–", medium: "TVアニメ", note: "計算高くも憎めない次女役を軽妙なテンポで好演" },
         { workKey: null, title: "魔女の宅急便", role: "キキ / ウルスラ", year: "1989", medium: "劇場アニメ", note: "思春期の揺らぎと年上の画家の落ち着きを一人二役で表現" },
-        { workKey: null, title: "忍たま乱太郎", role: "猪名寺乱太郎", year: "1993–", medium: "TVアニメ", note: "素直で前向きな主人公を長年にわたり温かく演じ続ける" },
+        { workKey: null, title: "忍たま乱太郎", role: "猪名寺乱太郎", year: "1993–", medium: "TVアニメ", note: "素直で前向きな主人公を長年温かく演じ続ける" },
         { workKey: null, title: "ゲゲゲの鬼太郎（第5作）", role: "鬼太郎", year: "2007–2009", medium: "TVアニメ", note: "凛としたヒーロー性を備えた令和前の鬼太郎像を構築" }
       ]
     },
@@ -660,13 +660,13 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [44, 84],
       waveSeed: 73,
       awards: ["第13回声優アワード 富山敬賞", "東京アニメアワード 個人賞（声優部門）"],
-      bio: "弾むような少年声とキレのあるツッコミ、さらにクールな天才肌まで自在に操る名優。80年代末から現代まで、主要少年漫画の看板キャラクターを数え切れないほど担ってきた。",
+      bio: "弾むような少年声とキレのあるツッコミ、クールな天才肌まで操る名優。80年代末から現代まで、主要少年漫画の看板キャラクターを数え切れないほど担ってきた",
       works: [
-        { workKey: "conan", title: "名探偵コナン", role: "工藤新一 / 怪盗キッド", year: "1996–", medium: "TVアニメ・劇場版", note: "正義感あふれる探偵と華麗な怪盗の二枚看板を鮮やかに演じ分け" },
-        { workKey: "onepiece", title: "ONE PIECE", role: "ウソップ", year: "1999–", medium: "TVアニメ・劇場版", note: "臆病さとここ一番の勇気を等身大の芝居で愛される名キャラへ" },
+        { workKey: "conan", title: "名探偵コナン", role: "工藤新一 / 怪盗キッド", year: "1996–", medium: "TVアニメ・劇場版", note: "正義感あふれる探偵と華麗な怪盗の二枚看板を演じ分け" },
+        { workKey: "onepiece", title: "ONE PIECE", role: "ウソップ", year: "1999–", medium: "TVアニメ・劇場版", note: "臆病さとここ一番の勇気を等身大の芝居で愛される名キャラに" },
         { workKey: "ranma", title: "らんま1/2", role: "早乙女乱馬（男）", year: "1989 / 2024–", medium: "TVアニメ", note: "初主演作にして令和の新作でも変わらぬ疾走感を披露" },
         { workKey: null, title: "犬夜叉", role: "犬夜叉", year: "2000–2010", medium: "TVアニメ・劇場版", note: "不器用な優しさと熱い闘志を併せ持つ不朽の少年ヒーロー" },
-        { workKey: null, title: "DEATH NOTE", role: "L（エル）", year: "2006–2007", medium: "TVアニメ", note: "静謐でミステリアスな天才探偵役で演技の奥行きを見せつけた" }
+        { workKey: null, title: "DEATH NOTE", role: "L（エル）", year: "2006–2007", medium: "TVアニメ", note: "静謐でミステリアスな天才探偵役で演技の奥行きを見せた" }
       ]
     },
 
@@ -689,13 +689,13 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [34, 72],
       waveSeed: 19,
       awards: ["第3回声優アワード 主演男優賞", "声優アワード最多得票賞 5年連続殿堂入り"],
-      bio: "精緻な言葉のコントロールと透明感のある中音域で、現代アニメの知性派・繊細派・毒舌キャラを牽引するトップランナー。長台詞の緩急と感情の機微を捉える技術は圧巻の一言。",
+      bio: "精緻な言葉のコントロールと透明感のある中音域で、現代アニメの知性派・繊細派・毒舌キャラを牽引するトップランナー。長台詞の緩急と感情の機微を捉える技術が圧巻",
       works: [
         { workKey: "shingeki", title: "進撃の巨人", role: "リヴァイ", year: "2013–2023", medium: "TVアニメ", note: "冷徹な佇まいの奥に仲間への深い情を宿す人類最強の兵士を熱演" },
-        { workKey: "natsume", title: "夏目友人帳", role: "夏目貴志", year: "2008–", medium: "TVアニメ・劇場版", note: "静かで温かな語りで作品全体の空気を決定づける代表作" },
-        { workKey: "monogatari", title: "〈物語〉シリーズ", role: "阿良々木暦", year: "2009–", medium: "TVアニメ", note: "膨大なモノローグと高速ツッコミを軽快に捌く圧巻の技量" },
+        { workKey: "natsume", title: "夏目友人帳", role: "夏目貴志", year: "2008–", medium: "TVアニメ・劇場版", note: "静かで温かな語りで作品全体の空気を決定づけた代表作" },
+        { workKey: "monogatari", title: "〈物語〉シリーズ", role: "阿良々木暦", year: "2009–", medium: "TVアニメ", note: "膨大なモノローグと高速ツッコミを軽快に捌く技量" },
         { workKey: "onepiece", title: "ONE PIECE", role: "トラファルガー・ロー", year: "2009–", medium: "TVアニメ", note: "クールな知略と秘めた熱さを宿す人気海賊を好演" },
-        { workKey: "urusei", title: "うる星やつら（2022）", role: "諸星あたる", year: "2022–2024", medium: "TVアニメ", note: "名作の主人公を現代のテンポと敬意を込めて見事に継承" }
+        { workKey: "urusei", title: "うる星やつら（2022）", role: "諸星あたる", year: "2022–2024", medium: "TVアニメ", note: "名作の主人公を現代のテンポと敬意を込めて継承" }
       ]
     },
     {
@@ -716,13 +716,13 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [18, 56],
       waveSeed: 29,
       awards: ["第4回・第9回声優アワード 主演男優賞", "第9回パーソナリティ賞"],
-      bio: "温もりと艶を湛えた美低音から弾けるコミカル芝居まで振り幅の広い人気実力派。圧倒的なカリスマを持つ執事や孤高の戦士を演じれば、ひと声で場の空気を引き締める。",
+      bio: "温もりと艶を湛えた美低音から弾けるコミカル芝居まで振り幅の広い人気実力派。圧倒的なカリスマを持つ執事や孤高の戦士を演じれば、ひと声で場の空気を引き締める",
       works: [
         { workKey: "jojo_so", title: "ジョジョの奇妙な冒険 シリーズ", role: "空条承太郎", year: "2014–2023", medium: "TVアニメ", note: "「やれやれだぜ」に宿る静かな凄みと父性を第3部から第6部まで体現" },
         { workKey: "shingeki", title: "進撃の巨人", role: "エルヴィン・スミス", year: "2013–2019", medium: "TVアニメ", note: "調査兵団を導く演説と覚悟の声で屈指の名場面を創出" },
         { workKey: "kuroshitsuji", title: "黒執事", role: "セバスチャン・ミカエリス", year: "2008–", medium: "TVアニメ", note: "端正な敬語と悪魔の艶を兼ね備えたキャリアの象徴的役柄" },
         { workKey: "bleach", title: "BLEACH", role: "月島秀九郎", year: "2011–", medium: "TVアニメ", note: "穏やかな物腰に不気味な知性を潜ませた存在感" },
-        { workKey: null, title: "おそ松さん", role: "松野十四松", year: "2015–", medium: "TVアニメ", note: "低音二枚目のイメージを鮮やかに覆す突き抜けたハイテンション演技" }
+        { workKey: null, title: "おそ松さん", role: "松野十四松", year: "2015–", medium: "TVアニメ", note: "低音二枚目のイメージを覆す突き抜けたハイテンション演技" }
       ]
     },
     {
@@ -743,9 +743,9 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [22, 62],
       waveSeed: 37,
       awards: ["第18回・第19回声優アワード MVS（2年連続）", "洋画吹替キャプテン・アメリカ役"],
-      bio: "自然体で余裕を感じさせる響きと、一瞬で空間を支配する圧倒的なカリスマ性を併せ持つトップ声優。軽妙な兄貴分から最強の術師、等身大の青年役まで説得力の高さは随一。",
+      bio: "自然体で余裕を感じさせる響きと、一瞬で空間を支配するカリスマ性を併せ持つトップ声優。軽妙な兄貴分から最強の術師、等身大の青年役まで説得力が随一",
       works: [
-        { workKey: "jujutsu", title: "呪術廻戦", role: "五条悟", year: "2020–", medium: "TVアニメ・劇場版", note: "飄々とした軽やかさと最強の威圧感を自在に往復する社会現象的当たり役" },
+        { workKey: "jujutsu", title: "呪術廻戦", role: "五条悟", year: "2020–", medium: "TVアニメ・劇場版", note: "飄々とした軽やかさと最強の威圧感を往復する社会現象的な当たり役" },
         { workKey: "haikyu", title: "ハイキュー!!", role: "黒尾鉄朗", year: "2014–2024", medium: "TVアニメ・劇場版", note: "食えない策士でありながらチームを束ねる頼もしさを好演" },
         { workKey: "frieren", title: "葬送のフリーレン", role: "ザイン", year: "2023–", medium: "TVアニメ", note: "人生の機微を知る大人の僧侶を肩の力を抜いた名調子で表現" },
         { workKey: "heroaca", title: "僕のヒーローアカデミア", role: "ホークス", year: "2020–2025", medium: "TVアニメ", note: "掴みどころのない軽妙さと胸の奥の信念を巧みに表現" },
@@ -770,10 +770,10 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [18, 58],
       waveSeed: 47,
       awards: ["第3回声優アワード 助演男優賞", "自社AGRS設立・プロデューサーとしても活躍"],
-      bio: "気だるげな低音ツッコミと、ここ一番で胸を貫く熱量あふれるシリアス芝居の落差で絶大な支持を誇る個性派の雄。鋭い言語センスと間合いは唯一無二のコメディリズムを生む。",
+      bio: "気だるげな低音ツッコミと、ここ一番で胸を貫く熱量あふれるシリアス芝居の落差で支持される個性派。鋭い言語センスと間合いが唯一無二のコメディリズムを生む",
       works: [
         { workKey: "gintama", title: "銀魂", role: "坂田銀時", year: "2006–", medium: "TVアニメ・劇場版", note: "ダメ大人と侍の魂を鮮やかに行き来する永遠の代表作" },
-        { workKey: "kimetsu", title: "鬼滅の刃", role: "悲鳴嶼行冥", year: "2019–", medium: "TVアニメ", note: "慈悲深い念仏と岩柱としての圧倒的貫禄を重厚な低音で表現" },
+        { workKey: "kimetsu", title: "鬼滅の刃", role: "悲鳴嶼行冥", year: "2019–", medium: "TVアニメ", note: "慈悲深い念仏と岩柱としての貫禄を重厚な低音で表現" },
         { workKey: "jojo_so", title: "ジョジョの奇妙な冒険（第2部）", role: "ジョセフ・ジョースター", year: "2012", medium: "TVアニメ", note: "機転とユーモア溢れる名台詞の数々を快演" },
         { workKey: "persona5", title: "ペルソナ5 ザ・ロイヤル", role: "喜多川祐介", year: "2016 / 2019", medium: "ゲーム", note: "美意識に生きる孤高かつ天然な芸術家キャラを絶妙なトーンで演出" },
         { workKey: null, title: "涼宮ハルヒの憂鬱", role: "キョン", year: "2006–2010", medium: "TVアニメ・劇場版", note: "軽妙なモノローグ語りという2000年代アニメの新様式を確立" }
@@ -797,12 +797,12 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [28, 76],
       waveSeed: 59,
       awards: ["第2回声優アワード 主演男優賞", "第8回歌唱賞 / 歌手・舞台・ドラマでも活躍"],
-      bio: "演劇的なダイナミズムと華やかな声色を武器に、声優・アーティスト・俳優と多領域で輝くエンターテイナー。知性的な美青年から狂気を帯びた怪演、弾けるコメディまで観客を一瞬で惹き込む。",
+      bio: "演劇的なダイナミズムと華やかな声色を武器に、声優・アーティスト・俳優と多領域で輝くエンターテイナー。知性的な美青年から狂気を帯びた怪演、弾けるコメディまで観客を一瞬で惹き込む",
       works: [
-        { workKey: "bungo", title: "文豪ストレイドッグス", role: "太宰治", year: "2016–", medium: "TVアニメ", note: "軽やかな飄々さと底知れない虚無・知略を華麗に演じ分け" },
-        { workKey: "kimetsu", title: "鬼滅の刃", role: "童磨", year: "2022–", medium: "TVアニメ・劇場版", note: "朗らかな声色に不気味な空虚さを宿らせた鳥肌ものの怪演" },
+        { workKey: "bungo", title: "文豪ストレイドッグス", role: "太宰治", year: "2016–", medium: "TVアニメ", note: "軽やかな飄々さと底知れない虚無・知略を演じ分け" },
+        { workKey: "kimetsu", title: "鬼滅の刃", role: "童磨", year: "2022–", medium: "TVアニメ・劇場版", note: "朗らかな声色に不気味な空虚さを宿らせた怪演" },
         { workKey: "urusei", title: "うる星やつら（2022）", role: "面堂終太郎", year: "2022–2024", medium: "TVアニメ", note: "気品とコミカルな崩れを全力で表現した名バイプレイヤー" },
-        { workKey: "haikyu", title: "ハイキュー!!", role: "宮侑", year: "2020", medium: "TVアニメ", note: "関西弁の挑発的なセッター像に圧倒的なスター性を付与" },
+        { workKey: "haikyu", title: "ハイキュー!!", role: "宮侑", year: "2020", medium: "TVアニメ", note: "関西弁の挑発的なセッター像にスター性を付与" },
         { workKey: null, title: "DEATH NOTE / STEINS;GATE", role: "夜神月 / 岡部倫太郎", year: "2006 / 2011", medium: "TVアニメ", note: "アニメ史に残る二大カリスマ主人公を鮮烈な振れ幅で確立" }
       ]
     },
@@ -824,7 +824,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [10, 46],
       waveSeed: 67,
       awards: ["第15回声優アワード 主演男優賞", "連続テレビ小説語り・俳優としても活躍"],
-      bio: "ハスキーな色気と枯れた渋みを併せ持つ、一聴して忘れられない極上の低音ボイス。映画・ドラマ俳優としての実写経験にも裏打ちされた自然な間合いが、大人の男の哀愁と凄みを際立たせる。",
+      bio: "ハスキーな色気と枯れた渋みを併せ持つ、一聴して忘れられない低音ボイス。映画・ドラマ俳優としての実写経験に裏打ちされた自然な間合いが、大人の男の哀愁と凄みを際立たせる",
       works: [
         { workKey: "jujutsu", title: "呪術廻戦", role: "七海建人", year: "2020–2023", medium: "TVアニメ", note: "静かなプロ意識と秘めた優しさを滲ませ絶大な支持を獲得" },
         { workKey: "kamuy", title: "ゴールデンカムイ", role: "尾形百之助", year: "2018–", medium: "TVアニメ", note: "冷徹な狙撃手の底知れなさを抑制の効いた低音で体現" },
@@ -851,7 +851,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [26, 68],
       waveSeed: 79,
       awards: ["第6回声優アワード 海外ファン賞", "ゲーム・アニメ双方で多数の代表作"],
-      bio: "端正で涼やかな声質に、時に不穏な影や軽快なペテン師の艶を宿す技巧派。冷静沈着な剣士から胡散臭い名メンター、哲学的な黒幕まで物語の核を担う役どころで無類の安定感を誇る。",
+      bio: "端正で涼やかな声質に、時に不穏な影や軽快なペテン師の艶を宿す技巧派。冷静沈着な剣士から胡散臭い名メンター、哲学的な黒幕まで物語の核を担い、安定感が無類",
       works: [
         { workKey: "kimetsu", title: "鬼滅の刃", role: "冨岡義勇", year: "2019–", medium: "TVアニメ・劇場版", note: "言葉少なな水柱の誠実さと不器用な優しさを静謐に表現" },
         { workKey: "geass", title: "コードギアス 反逆のルルーシュ", role: "枢木スザク", year: "2006–", medium: "TVアニメ・劇場版", note: "正義と葛藤に揺れるもう一人の主人公を繊細に熱演" },
@@ -878,7 +878,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [36, 80],
       waveSeed: 83,
       awards: ["第1回声優アワード サブキャラクター賞", "第20回声優アワード MVS（2026年）"],
-      bio: "中性的な透明感と得も言われぬミステリアスな響きを持つ唯一無二の表現者。儚い少年、達観した美青年、強烈な悪役、さらには一人多役の落語芝居まで、声だけで観る者の視線を奪う。",
+      bio: "中性的な透明感と神秘的な響きを持つ唯一無二の表現者。儚い少年、達観した美青年、強烈な悪役、一人多役の落語芝居まで、声だけで視線を奪う",
       works: [
         { workKey: "eva", title: "エヴァンゲリオン シリーズ", role: "渚カヲル", year: "1996–2021", medium: "TVアニメ・劇場版", note: "わずか1話のTV登場から永遠の伝説となった透明感の極致" },
         { workKey: "kimetsu", title: "鬼滅の刃", role: "猗窩座", year: "2020–", medium: "劇場版・TVアニメ", note: "武人としての執念と悲壮な過去を圧倒的な熱量で体現" },
@@ -905,7 +905,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [14, 58],
       waveSeed: 89,
       awards: ["第15回声優アワード 助演男優賞", "アニメ・ゲーム・ナレーションの重鎮"],
-      bio: "気品と狂気、滑稽さと威厳を自在に織り交ぜる希代のカリスマ声優。唯一無二の艶を帯びた低中音は、悪の帝王や謎めいた策士に圧倒的な説得力と中毒性を与える。",
+      bio: "気品と狂気、滑稽さと威厳を織り交ぜる希代のカリスマ声優。艶を帯びた低中音が、悪の帝王や謎めいた策士に圧倒的な説得力と中毒性を与える",
       works: [
         { workKey: "jojo_so", title: "ジョジョの奇妙な冒険 シリーズ", role: "ディオ・ブランドー（DIO）", year: "2012–2023", medium: "TVアニメ", note: "「無駄無駄」の咆哮と帝王の艶で世界中に知られる伝説的怪演" },
         { workKey: "shingeki", title: "進撃の巨人", role: "ジーク・イェーガー", year: "2017–2023", medium: "TVアニメ", note: "飄々とした語り口に冷徹な計画と哀しみを滲ませた重要役" },
@@ -932,13 +932,13 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [28, 76],
       waveSeed: 97,
       awards: ["第1回声優アワード 初代主演男優賞", "第3回海外ファン賞"],
-      bio: "演劇的な高揚感と鋭い知性、そしてコミカルな軽妙さを自在に操る初代声優アワード主演男優賞受賞者。カリスマ的指揮官から奇抜なマスコット教師まで圧倒的な表現の幅を誇る。",
+      bio: "演劇的な高揚感と鋭い知性、コミカルな軽妙さを操る初代声優アワード主演男優賞受賞者。カリスマ的指揮官から奇抜なマスコット教師まで表現の幅が広い",
       works: [
         { workKey: "geass", title: "コードギアス 反逆のルルーシュ", role: "ルルーシュ・ランペルージ", year: "2006–", medium: "TVアニメ・劇場版", note: "「命じる」の一声で時代を席巻した劇的カリスマ演技の金字塔" },
         { workKey: "persona5", title: "ペルソナ5 ザ・ロイヤル", role: "主人公（ジョーカー / 雨宮蓮）", year: "2016 / 2019", medium: "ゲーム・TVアニメ", note: "静かな佇まいと怪盗としての華やかな決め台詞が世界的人気に" },
         { workKey: "kuroshitsuji", title: "黒執事", role: "グレル・サトクリフ", year: "2008–", medium: "TVアニメ", note: "振り切ったハイテンション芝居で鮮烈な個性を放つ名脇役" },
         { workKey: "bleach", title: "BLEACH", role: "綾瀬川弓親 / 小島水色", year: "2004–", medium: "TVアニメ", note: "美意識の高い死神役で軽妙な存在感を発揮" },
-        { workKey: null, title: "暗殺教室", role: "殺せんせー", year: "2015–2016", medium: "TVアニメ", note: "軽妙なギャグと生徒を想う深い慈愛を見事に両立した代表作" }
+        { workKey: null, title: "暗殺教室", role: "殺せんせー", year: "2015–2016", medium: "TVアニメ", note: "軽妙なギャグと生徒を想う慈愛を両立した代表作" }
       ]
     },
     {
@@ -959,10 +959,10 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [56, 95],
       waveSeed: 101,
       awards: ["第2回声優アワード サブキャラクター女優賞", "第3回主演女優賞"],
-      bio: "甘く澄んだ鈴のような高音と芯のある感情表現で、2000年代以降のヒロイン史を塗り替えた実力派。ツンデレヒロインの金字塔にとどまらず、誠実な少年役やコミカルな掛け合いでも無類の輝きを放つ。",
+      bio: "甘く澄んだ鈴のような高音と芯のある感情表現で、2000年代以降のヒロイン史を塗り替えた実力派。ツンデレヒロインの金字塔にとどまらず、誠実な少年役やコミカルな掛け合いでも輝く",
       works: [
-        { workKey: "gintama", title: "銀魂", role: "神楽", year: "2006–", medium: "TVアニメ・劇場版", note: "破天荒な中華娘のパワーと万事屋の愛おしい妹分を見事に体現" },
-        { workKey: "bleach", title: "BLEACH", role: "黒崎夏梨 / 涅ネム", year: "2004–", medium: "TVアニメ", note: "サバサバした妹役と寡黙な副隊長役を鮮やかに掛け持ち" },
+        { workKey: "gintama", title: "銀魂", role: "神楽", year: "2006–", medium: "TVアニメ・劇場版", note: "破天荒な中華娘のパワーと万事屋の愛おしい妹分を体現" },
+        { workKey: "bleach", title: "BLEACH", role: "黒崎夏梨 / 涅ネム", year: "2004–", medium: "TVアニメ", note: "サバサバした妹役と寡黙な副隊長役を掛け持ち" },
         { workKey: "jujutsu", title: "呪術廻戦", role: "西宮桃", year: "2020–", medium: "TVアニメ", note: "可愛らしさの中に鋭い気概を宿す京都校の呪術師を好演" },
         { workKey: null, title: "鋼の錬金術師", role: "アルフォンス・エルリック", year: "2003 / 2009", medium: "TVアニメ", note: "大きな鎧に宿る優しい少年の魂を繊細に表現した不朽の名演" },
         { workKey: null, title: "とらドラ！ / 灼眼のシャナ", role: "逢坂大河 / シャナ", year: "2005 / 2008", medium: "TVアニメ", note: "不器用な強がりと涙の表現で一時代を築いたヒロイン群" }
@@ -986,7 +986,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [34, 84],
       waveSeed: 109,
       awards: ["第3回助演女優賞 / 第4回主演女優賞", "第5回海外ファン賞 / 第9回助演女優賞"],
-      bio: "中学生デビュー以来、比類なき演技力と艶やかな声質で常に最前線を走り続ける名女優。大人の色気、少年の凛々しさ、狂気と無垢さまで、台詞の行間まで立ち上げる表現力は別格。",
+      bio: "中学生デビュー以来、演技力と艶やかな声質で常に最前線を走り続ける名女優。大人の色気、少年の凛々しさ、狂気と無垢さまで、台詞の行間を立ち上げる表現力は別格",
       works: [
         { workKey: "lupin", title: "ルパン三世 シリーズ", role: "峰不二子（3代目）", year: "2011–", medium: "TVアニメ・劇場版", note: "魅惑的で自立した大人の女性の艶を現代的に昇華" },
         { workKey: "kimetsu", title: "鬼滅の刃 遊郭編", role: "堕姫", year: "2021–2022", medium: "TVアニメ", note: "花魁の妖艶さと幼い脆さが交錯する圧巻の感情表現" },
@@ -1013,9 +1013,9 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [44, 86],
       waveSeed: 113,
       awards: ["声優・歌手・ミュージカル・エッセイストとして多才に活躍"],
-      bio: "凛とした知性と清らかな透明感、そこにほんのり影を宿す唯一無二の美声。子役・洋画吹替出身の確かな芝居心と音楽的感性が融合し、少年から神秘的な女性、荘厳な語りまで気品高く響く。",
+      bio: "凛とした知性と清らかな透明感に、ほんのり影を宿す唯一無二の美声。子役・洋画吹替出身の芝居心と音楽的感性が融合し、少年から神秘的な女性、荘厳な語りまで気品高く響く",
       works: [
-        { workKey: "kuroshitsuji", title: "黒執事", role: "シエル・ファントムハイヴ", year: "2008–", medium: "TVアニメ", note: "気高い貴族少年の冷徹さと孤独を気品あふれる声で確立" },
+        { workKey: "kuroshitsuji", title: "黒執事", role: "シエル・ファントムハイヴ", year: "2008–", medium: "TVアニメ", note: "気高い貴族少年の冷徹さと孤独を気品ある声で確立" },
         { workKey: "monogatari", title: "〈物語〉シリーズ", role: "忍野忍", year: "2012–", medium: "TVアニメ・劇場版", note: "幼女姿に宿る古風な吸血鬼の威厳と愛嬌を絶妙に表現" },
         { workKey: "eva", title: "ヱヴァンゲリヲン新劇場版", role: "真希波・マリ・イラストリアス", year: "2009–2021", medium: "劇場アニメ", note: "新劇場版に爽快な風を吹き込んだ自由闊達なパイロット役" },
         { workKey: "kimetsu", title: "鬼滅の刃", role: "珠世", year: "2019–", medium: "TVアニメ", note: "穏やかな慈愛と鬼舞辻への揺るがぬ意志を気高く体現" },
@@ -1040,12 +1040,12 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [48, 90],
       waveSeed: 127,
       awards: ["第1回声優アワード 歌唱賞 / 第4回富山敬賞", "NHK紅白歌合戦 6年連続出場"],
-      bio: "声優史上初のNHK紅白歌合戦出場や東京ドーム単独公演など、声優アーティストの可能性を押し広げた立役者。繊細で可憐な少女から凛々しい剣士・大人の女性まで力強い芯のある声が光る。",
+      bio: "声優史上初のNHK紅白歌合戦出場や東京ドーム単独公演など、声優アーティストの可能性を押し広げた立役者。繊細で可憐な少女から凛々しい剣士・大人の女性まで、芯のある声が光る",
       works: [
-        { workKey: "persona5", title: "ペルソナ5 ザ・ロイヤル", role: "高巻杏", year: "2016 / 2019", medium: "ゲーム・TVアニメ", note: "華やかさと友人想いの真っ直ぐな優しさを鮮やかに表現" },
+        { workKey: "persona5", title: "ペルソナ5 ザ・ロイヤル", role: "高巻杏", year: "2016 / 2019", medium: "ゲーム・TVアニメ", note: "華やかさと友人想いの優しさを表現" },
         { workKey: "sailormoon", title: "美少女戦士セーラームーンCosmos", role: "火球皇女", year: "2023", medium: "劇場アニメ", note: "高貴な佇まいと切実な祈りを気品ある声で体現" },
         { workKey: "urusei", title: "うる星やつら（2022）", role: "クラマ", year: "2022–2024", medium: "TVアニメ", note: "誇り高いカラス天狗の姫を気迫とユーモアを込めて好演" },
-        { workKey: "onepiece", title: "ONE PIECE", role: "光月日和（小紫）", year: "2019–", medium: "TVアニメ", note: "ワノ国一の遊女の艶と気丈な姫君の二面性を鮮やかに演じ分け" },
+        { workKey: "onepiece", title: "ONE PIECE", role: "光月日和（小紫）", year: "2019–", medium: "TVアニメ", note: "ワノ国一の遊女の艶と気丈な姫君の二面性を演じ分け" },
         { workKey: null, title: "NARUTO / 魔法少女リリカルなのは", role: "日向ヒナタ / フェイト・テスタロッサ", year: "2002 / 2004", medium: "TVアニメ", note: "健気な強さと凛とした優しさで国内外のファンを魅了" }
       ]
     },
@@ -1067,11 +1067,11 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [40, 88],
       waveSeed: 131,
       awards: ["第8回声優アワード 高橋和枝賞", "アニメ・ナレーション・ドラマでも活躍"],
-      bio: "90年代アニメを代表する二大ヒロイン『セーラームーン』と『エヴァンゲリオン』を同時に担ったレジェンド的女優。天真爛漫な可愛らしさから頼れる大人の姉御肌、艶やかな女帝まで無類の華を放つ。",
+      bio: "90年代アニメを代表する二大ヒロイン『セーラームーン』と『エヴァンゲリオン』を同時に担ったレジェンド。天真爛漫な可愛らしさから頼れる姉御肌、艶やかな女帝まで華がある",
       works: [
         { workKey: "sailormoon", title: "美少女戦士セーラームーン", role: "月野うさぎ（セーラームーン）", year: "1992–2023", medium: "TVアニメ・劇場版", note: "泣き虫から愛と正義の戦士へ成長する普遍的ヒロインを30年以上体現" },
         { workKey: "eva", title: "エヴァンゲリオン シリーズ", role: "葛城ミサト", year: "1995–2021", medium: "TVアニメ・劇場版", note: "豪快な日常と指揮官としての重責・母性を圧巻のリアリティで表現" },
-        { workKey: "onepiece", title: "ONE PIECE", role: "ボア・ハンコック", year: "2009–", medium: "TVアニメ", note: "孤高の女帝の威厳と恋する乙女のギャップを華麗に演じ分け" },
+        { workKey: "onepiece", title: "ONE PIECE", role: "ボア・ハンコック", year: "2009–", medium: "TVアニメ", note: "孤高の女帝の威厳と恋する乙女のギャップを演じ分け" },
         { workKey: "jujutsu", title: "呪術廻戦", role: "冥冥", year: "2020–", medium: "TVアニメ", note: "飄々とした現実主義と大人の余裕を艶やかに表現" },
         { workKey: null, title: "ドラえもん", role: "野比玉子（のび太のママ）", year: "2005–", medium: "TVアニメ", note: "日本の茶の間に親しまれる温かくも厳しい母親像を長年担当" }
       ]
@@ -1094,13 +1094,13 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [30, 74],
       waveSeed: 137,
       awards: ["第1回声優アワード 初代主演女優賞", "演劇集団円出身・舞台でも第一線"],
-      bio: "舞台で鍛え抜かれた爆発的な感情表現と、芯に炎を宿したようなハスキーなアルトボイス。葛藤する少年主人公を演じさせれば右に出る者がなく、気高い女性や奇才キャラにも強烈な生命力を注ぐ。",
+      bio: "舞台で鍛えた爆発的な感情表現と、芯に炎を宿したようなハスキーなアルトボイス。葛藤する少年主人公を演じさせれば右に出る者がなく、気高い女性や奇才キャラにも強烈な生命力を注ぐ",
       works: [
         { workKey: "shingeki", title: "進撃の巨人", role: "ハンジ・ゾエ", year: "2013–2023", medium: "TVアニメ", note: "探究心の熱狂から団長としての重責・誇り高い幕引きまで渾身の熱演" },
         { workKey: "bleach", title: "BLEACH 千年血戦篇", role: "日番谷冬獅郎", year: "2004–2026", medium: "TVアニメ", note: "冷静沈着な天才少年隊長を凛とした声で20年以上体現" },
-        { workKey: "onepiece", title: "ONE PIECE", role: "マダム・シャーリー", year: "2011–", medium: "TVアニメ", note: "魚人島の予言者としてミステリアスかつ重厚な存在感を放つ" },
-        { workKey: null, title: "鋼の錬金術師", role: "エドワード・エルリック", year: "2003 / 2009", medium: "TVアニメ", note: "怒りも悔しさも真っ直ぐに叩きつける2000年代少年主人公の到達点" },
-        { workKey: null, title: "NANA / ∀ガンダム", role: "大崎ナナ / ロラン・セアック", year: "1999 / 2006", medium: "TVアニメ", note: "孤高のロックボーカルと穏やかな少年兵という鮮やかな振り幅" }
+        { workKey: "onepiece", title: "ONE PIECE", role: "マダム・シャーリー", year: "2011–", medium: "TVアニメ", note: "魚人島の予言者として神秘的かつ重厚な存在感を放つ" },
+        { workKey: null, title: "鋼の錬金術師", role: "エドワード・エルリック", year: "2003 / 2009", medium: "TVアニメ", note: "怒りも悔しさも真っ直ぐ叩きつける2000年代少年主人公の到達点" },
+        { workKey: null, title: "NANA / ∀ガンダム", role: "大崎ナナ / ロラン・セアック", year: "1999 / 2006", medium: "TVアニメ", note: "孤高のロックボーカルと穏やかな少年兵という振り幅" }
       ]
     },
 
@@ -1123,10 +1123,10 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [54, 94],
       waveSeed: 149,
       awards: ["第9回声優アワード 助演女優賞", "アジア全域で絶大な人気を誇る声優・歌手"],
-      bio: "柔らかな空気を含んだ唯一無二の癒やしボイスで2010年代以降のアニメ界を象徴する存在。可憐なヒロインから芯の強い刑事、狂気を孕んだ豹変芝居まで、声の揺らぎで聴く人の心を掴む。",
+      bio: "柔らかな空気を含んだ癒やしボイスで2010年代以降のアニメ界を象徴する存在。可憐なヒロインから芯の強い刑事、狂気を孕んだ豹変芝居まで、声の揺らぎで心を掴む",
       works: [
         { workKey: "kimetsu", title: "鬼滅の刃", role: "甘露寺蜜璃", year: "2019–", medium: "TVアニメ", note: "天真爛漫な可愛らしさと恋柱としての凛々しさを弾けるように表現" },
-        { workKey: "monogatari", title: "〈物語〉シリーズ", role: "千石撫子", year: "2009–", medium: "TVアニメ", note: "可憐な少女像と心の闇の爆発で代表曲とともに社会現象を起こした" },
+        { workKey: "monogatari", title: "〈物語〉シリーズ", role: "千石撫子", year: "2009–", medium: "TVアニメ", note: "可憐な少女像と心の闇の爆発で、代表曲とともに社会現象を起こした" },
         { workKey: "psychopass", title: "PSYCHO-PASS サイコパス", role: "常守朱", year: "2012–", medium: "TVアニメ・劇場版", note: "新人監視官から信念を貫くリーダーへの成長を緻密に演じ切った" },
         { workKey: "gotoubun", title: "五等分の花嫁", role: "中野一花", year: "2019–", medium: "TVアニメ・劇場版", note: "少し大人びた長女の余裕と揺れる恋心を艶やかに表現" },
         { workKey: "jujutsu", title: "劇場版 呪術廻戦 0", role: "祈本里香", year: "2021", medium: "劇場アニメ", note: "無垢な少女と特級過呪怨霊の凄絶な変貌で観客を圧倒" }
@@ -1150,9 +1150,9 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [48, 90],
       waveSeed: 151,
       awards: ["第10回声優アワード 助演女優賞", "歌唱力・表現力でも屈指の評価"],
-      bio: "清らかな水のように澄み渡る美声と、緻密な演技設計で多くの名作を支える実力派。穏やかな微笑みの奥に刃を隠す役から、激情の長台詞、繊細な手話・発声表現まで息を呑む完成度を誇る。",
+      bio: "清らかな水のように澄んだ美声と、緻密な演技設計で多くの名作を支える実力派。穏やかな微笑みの奥に刃を隠す役から、激情の長台詞、繊細な手話・発声表現まで完成度が高い",
       works: [
-        { workKey: "kimetsu", title: "鬼滅の刃", role: "胡蝶しのぶ", year: "2019–", medium: "TVアニメ・劇場版", note: "優美な敬語の奥に深い怒りと覚悟を秘めた蟲柱を完璧に体現" },
+        { workKey: "kimetsu", title: "鬼滅の刃", role: "胡蝶しのぶ", year: "2019–", medium: "TVアニメ・劇場版", note: "優美な敬語の奥に深い怒りと覚悟を秘めた蟲柱を体現" },
         { workKey: "spyfamily", title: "SPY×FAMILY", role: "ヨル・フォージャー", year: "2022–", medium: "TVアニメ・劇場版", note: "おっとりした母性と凄腕の殺し屋の落差を愛らしく表現" },
         { workKey: "onepiece", title: "ONE PIECE", role: "ヤマト", year: "2021–", medium: "TVアニメ", note: "豪快で真っ直ぐな情熱を爽やかに響かせたワノ国の重要人物" },
         { workKey: "urusei", title: "うる星やつら（2022）", role: "おユキ", year: "2022–2024", medium: "TVアニメ", note: "優美で穏やかな雪女の佇まいにぴたりと調和" },
@@ -1177,11 +1177,11 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [44, 94],
       waveSeed: 157,
       awards: ["第6回声優アワード 史上最年少（当時）主演女優賞", "企画・原案制作でも多才に活躍"],
-      bio: "子役時代から磨かれた確かな演技感覚と、役ごとに声帯が変わったかのような憑依力を誇る天才肌。無垢な少女から達観した毒好き薬師、冷徹な軍人、愛嬌あふれるヒーローまで圧倒的な振れ幅を持つ。",
+      bio: "子役時代から磨いた演技感覚と、役ごとに声帯が変わったかのような憑依力を持つ天才肌。無垢な少女から達観した毒好き薬師、冷徹な軍人、愛嬌あふれるヒーローまで振れ幅が大きい",
       works: [
-        { workKey: "kusuriya", title: "薬屋のひとりごと", role: "猫猫（マオマオ）", year: "2023–", medium: "TVアニメ・劇場版", note: "淡々とした理性派トーンと毒・薬への熱狂の落差が社会現象的人気に" },
+        { workKey: "kusuriya", title: "薬屋のひとりごと", role: "猫猫（マオマオ）", year: "2023–", medium: "TVアニメ・劇場版", note: "淡々とした理性派トーンと毒・薬への熱狂の落差が社会現象的な人気に" },
         { workKey: "madoka", title: "魔法少女まどか☆マギカ", role: "鹿目まどか", year: "2011–2026", medium: "TVアニメ・劇場版", note: "優しさと覚悟を込めた演技で19歳での主演女優賞に輝いた原点" },
-        { workKey: "heroaca", title: "僕のヒーローアカデミア", role: "蛙吹梅雨", year: "2016–2026", medium: "TVアニメ", note: "独特の間合いと落ち着いた優しさで作品に欠かせない名キャラへ" },
+        { workKey: "heroaca", title: "僕のヒーローアカデミア", role: "蛙吹梅雨", year: "2016–2026", medium: "TVアニメ", note: "独特の間合いと落ち着いた優しさで作品に欠かせない名キャラに" },
         { workKey: "sao", title: "ソードアート・オンラインII", role: "ユウキ", year: "2014", medium: "TVアニメ", note: "限られた生を全力で駆け抜ける剣士を涙を誘う名演で体現" },
         { workKey: "persona5", title: "ペルソナ5 ザ・ロイヤル", role: "佐倉双葉", year: "2016 / 2019", medium: "ゲーム・TVアニメ", note: "引きこもりの天才ハッカーが心を開く軌跡を瑞々しく表現" }
       ]
@@ -1204,13 +1204,13 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [38, 82],
       waveSeed: 163,
       awards: ["第9回新人男優賞 / 第11回パーソナリティ賞", "第14回声優アワード 主演男優賞"],
-      bio: "優しさと誠実さを湛えた澄んだ少年声から、魂を振り絞る絶叫・繊細な心理葛藤・落ち着いた大人役まで自在にこなす令和アニメ界の顔。幅広いメディア発信でも声優の魅力を届けている。",
+      bio: "優しさと誠実さを湛えた澄んだ少年声から、魂を振り絞る絶叫・繊細な心理葛藤・落ち着いた大人役までこなす令和アニメ界の顔。幅広いメディア発信でも声優の魅力を届ける",
       works: [
         { workKey: "kimetsu", title: "鬼滅の刃", role: "竈門炭治郎", year: "2019–", medium: "TVアニメ・劇場版", note: "慈愛と揺るがぬ正義感、迫真の戦闘叫びで国民的主人公を確立" },
         { workKey: "dandadan", title: "ダンダダン", role: "オカルン（高倉健）", year: "2024–", medium: "TVアニメ", note: "気弱なオタク少年と変身後のダウナー低音の落差が鮮烈" },
         { workKey: "shingeki", title: "進撃の巨人 The Final Season", role: "ファルコ・グライス", year: "2020–2023", medium: "TVアニメ", note: "戦火の中で真っ直ぐな優しさを保つ少年を誠実に演じ切った" },
         { workKey: "bleach", title: "BLEACH 千年血戦篇", role: "グレミィ・トゥミュー", year: "2023", medium: "TVアニメ", note: "無邪気さと底知れない危うさが同居する強敵を怪演" },
-        { workKey: null, title: "東京喰種 / 四月は君の嘘 / オッドタクシー", role: "金木研 / 有馬公生 / 小戸川", year: "2014 / 2021", medium: "TVアニメ", note: "繊細な青春劇から41歳タクシー運転手まで驚異の演技幅を証明" }
+        { workKey: null, title: "東京喰種 / 四月は君の嘘 / オッドタクシー", role: "金木研 / 有馬公生 / 小戸川", year: "2014 / 2021", medium: "TVアニメ", note: "繊細な青春劇から41歳タクシー運転手まで演技幅を証明" }
       ]
     },
     {
@@ -1231,12 +1231,12 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [36, 80],
       waveSeed: 167,
       awards: ["第7回・第8回声優アワード 主演男優賞（2年連続）", "音声プロジェクト『そよぎフラクタル』主宰"],
-      bio: "全身全霊で感情をぶつける熱演と、繊細に震える少年の心の表現で2010年代以降のアニメ界を牽引。声優アワード主演男優賞2年連続受賞という偉業を成し遂げ、独立後も声の可能性を拓き続ける。",
+      bio: "全身全霊で感情をぶつける熱演と、繊細に震える少年の心の表現で2010年代以降のアニメ界を牽引。声優アワード主演男優賞を2年連続で受賞し、独立後も声の可能性を拓き続ける",
       works: [
         { workKey: "shingeki", title: "進撃の巨人", role: "エレン・イェーガー", year: "2013–2023", medium: "TVアニメ", note: "激昂する少年から宿命を背負う青年への10年の変貌を渾身で完走" },
         { workKey: "heroaca", title: "僕のヒーローアカデミア", role: "轟焦凍", year: "2016–2026", medium: "TVアニメ・劇場版", note: "静かなトーンの奥に家族への葛藤と熱い決意を宿す名演" },
         { workKey: "haikyu", title: "ハイキュー!!", role: "孤爪研磨", year: "2014–2024", medium: "TVアニメ・劇場版", note: "無気力な中に鋭い観察眼と静かな闘志が芽生える変化が絶品" },
-        { workKey: "kimetsu", title: "鬼滅の刃", role: "錆兎", year: "2019", medium: "TVアニメ", note: "限られた登場話数ながら主人公を導く凛とした存在感を刻印" },
+        { workKey: "kimetsu", title: "鬼滅の刃", role: "錆兎", year: "2019", medium: "TVアニメ", note: "限られた登場話数ながら主人公を導く凛とした存在感を刻んだ" },
         { workKey: "mashle", title: "マッシュル-MASHLE-", role: "レイン・エイムズ", year: "2023–", medium: "TVアニメ", note: "クールな神覚者と弟想いの不器用な優しさを好演" }
       ]
     },
@@ -1258,12 +1258,12 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [34, 78],
       waveSeed: 173,
       awards: ["第6回新人男優賞 / 第10回声優アワード 主演男優賞", "ギネス世界記録（スマホRPG単一声優セリフ数）"],
-      bio: "王道バトル主人公の芯の強さと、リミッターを外したような怪演・激情芝居の振れ幅で圧倒的存在感を放つ実力派。一作ごとに体当たりで役を掘り下げるストイックな姿勢が高く評価されている。",
+      bio: "王道バトル主人公の芯の強さと、リミッターを外したような怪演・激情芝居の振れ幅で存在感を放つ実力派。一作ごとに体当たりで役を掘り下げるストイックな姿勢が高く評価される",
       works: [
         { workKey: "sao", title: "ソードアート・オンライン", role: "キリト（桐ヶ谷和人）", year: "2012–", medium: "TVアニメ・劇場版", note: "黒の剣士のクールさと仲間を守る熱意で世界的ブレイク" },
         { workKey: "kimetsu", title: "鬼滅の刃", role: "嘴平伊之助", year: "2019–", medium: "TVアニメ・劇場版", note: "野性味あふれる猪突猛進さと仲間の温もりを知る成長を豪快に表現" },
         { workKey: "gotoubun", title: "五等分の花嫁", role: "上杉風太郎", year: "2019–", medium: "TVアニメ・劇場版", note: "不愛想ながら誠実な主人公として五つ子の中心を支えた" },
-        { workKey: "rezero", title: "Re:ゼロから始める異世界生活", role: "ペテルギウス・ロマネコンティ", year: "2016–", medium: "TVアニメ", note: "「怠惰ですね」の鮮烈な怪演で演技力の凄まじさを知らしめた" },
+        { workKey: "rezero", title: "Re:ゼロから始める異世界生活", role: "ペテルギウス・ロマネコンティ", year: "2016–", medium: "TVアニメ", note: "「怠惰ですね」の怪演で演技力を知らしめた" },
         { workKey: "jujutsu", title: "呪術廻戦", role: "究極メカ丸（与幸吉）", year: "2020–2023", medium: "TVアニメ", note: "切実な願いを抱く呪術師のドラマを胸に迫る芝居で表現" }
       ]
     },
@@ -1285,7 +1285,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [26, 84],
       waveSeed: 179,
       awards: ["第15回声優アワード MVS受賞", "バラエティ・朗読劇でも絶大な人気"],
-      bio: "弾けるように明るい少年声とキレのあるツッコミで長く愛されながら、近年は冷徹な敵役や底深い狂気でも新境地を開拓。泣き叫ぶヘタレ演技から一閃の覚悟への切り替えは鳥肌もの。",
+      bio: "弾けるように明るい少年声とキレのあるツッコミで長く愛され、近年は冷徹な敵役や底深い狂気でも新境地を開拓。泣き叫ぶヘタレ演技から一閃の覚悟への切り替えは鳥肌もの",
       works: [
         { workKey: "kimetsu", title: "鬼滅の刃", role: "我妻善逸", year: "2019–", medium: "TVアニメ・劇場版", note: "怯える騒がしさと霹靂一閃の凛とした静けさの緩急が圧巻" },
         { workKey: "shingeki", title: "進撃の巨人", role: "コニー・スプリンガー", year: "2013–2023", medium: "TVアニメ", note: "ムードメーカーの明るさから戦場の苦悩まで人間味豊かに体現" },
@@ -1312,7 +1312,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [20, 62],
       waveSeed: 181,
       awards: ["第5回声優アワード 新人男優賞", "東京アニメアワード 個人賞（声優部門）"],
-      bio: "力みを排したナチュラルな響きと、少し影を帯びたクールな声質が持ち味。感情を表に出さない皮肉屋から、内側に壊れそうな危うさを秘めたヴィランまで、余白のあるリアリズム演技が光る。",
+      bio: "力みを排したナチュラルな響きと、少し影を帯びたクールな声質が持ち味。感情を表に出さない皮肉屋から、内側に壊れそうな危うさを秘めたヴィランまで、余白のあるリアリズム演技が光る",
       works: [
         { workKey: "haikyu", title: "ハイキュー!!", role: "月島蛍", year: "2014–2024", medium: "TVアニメ・劇場版", note: "冷めた目線からバレーに熱中する瞬間への微細な変化が名演" },
         { workKey: "heroaca", title: "僕のヒーローアカデミア", role: "死柄木弔", year: "2016–2026", medium: "TVアニメ", note: "荒削りな苛立ちから破壊の象徴へと変貌する凄絶な芝居" },
@@ -1339,7 +1339,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [46, 92],
       waveSeed: 191,
       awards: ["第8回声優アワード 新人女優賞", "アーティスト・ナレーションでも幅広く活躍"],
-      bio: "華やかで弾むような明るい声質を軸に、コメディの突き抜けたテンポから知的な少年役、気だるげな美少年悪魔まで自在に演じ分ける人気実力派。作品に鮮やかな彩りと推進力をもたらす。",
+      bio: "華やかで弾むような明るい声質を軸に、コメディの突き抜けたテンポから知的な少年役、気だるげな美少年悪魔まで演じ分ける人気実力派。作品に彩りと推進力をもたらす",
       works: [
         { workKey: "chainsaw", title: "チェンソーマン", role: "天使の悪魔", year: "2022–", medium: "TVアニメ", note: "気だるげな中性的トーンと優しい本質を絶妙なバランスで表現" },
         { workKey: "gochiusa", title: "ご注文はうさぎですか？", role: "シャロ（桐間紗路）", year: "2014–", medium: "TVアニメ", note: "気丈なツッコミとカフェインで豹変するコミカルさが大人気" },
@@ -1366,11 +1366,11 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [42, 90],
       waveSeed: 193,
       awards: ["第12回声優アワード 助演女優賞・パーソナリティ賞", "TV・劇場アニメ・ゲームで第一線"],
-      bio: "明快な発声と豊かな声のニュアンスを武器に、元気なヒロインから凛とした実力者、苛烈な戦場を生きる少女まで幅広く担う実力派。細やかな語尾のニュアンスと掛け合いの瞬発力に定評がある。",
+      bio: "明快な発声と豊かな声のニュアンスを武器に、元気なヒロインから凛とした実力者、苛烈な戦場を生きる少女まで担う実力派。細やかな語尾のニュアンスと掛け合いの瞬発力に定評がある",
       works: [
-        { workKey: "heroaca", title: "僕のヒーローアカデミア", role: "麗日お茶子", year: "2016–2026", medium: "TVアニメ・劇場版", note: "温かな明るさと仲間を救うための覚悟を10年かけて体現" },
+        { workKey: "heroaca", title: "僕のヒーローアカデミア", role: "麗日お茶子", year: "2016–2026", medium: "TVアニメ・劇場版", note: "温かな明るさと仲間を救う覚悟を10年かけて体現" },
         { workKey: "gotoubun", title: "五等分の花嫁", role: "中野四葉", year: "2019–", medium: "TVアニメ・劇場版", note: "太陽のような献身と胸に秘めた想いの対比で感動を呼んだ" },
-        { workKey: "shingeki", title: "進撃の巨人 The Final Season", role: "ガビ・ブラウン", year: "2020–2023", medium: "TVアニメ", note: "狂信から気づきへと至る激しい葛藤を圧巻の熱演で表現" },
+        { workKey: "shingeki", title: "進撃の巨人 The Final Season", role: "ガビ・ブラウン", year: "2020–2023", medium: "TVアニメ", note: "狂信から気づきへ至る激しい葛藤を熱演で表現" },
         { workKey: "dandadan", title: "ダンダダン", role: "アイラ（白鳥愛羅）", year: "2024–", medium: "TVアニメ", note: "思い込みの激しいお嬢様キャラと戦闘時のカッコよさを快演" },
         { workKey: "gochiusa", title: "ご注文はうさぎですか？", role: "ココア（保登心愛）", year: "2014–", medium: "TVアニメ", note: "周囲を明るく照らすお姉ちゃん気質の主人公を愛らしく演じた" }
       ]
@@ -1393,13 +1393,13 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [52, 93],
       waveSeed: 197,
       awards: ["第10回声優アワード 主演女優賞", "日本映画批評家大賞 新人声優賞"],
-      bio: "清らかで芯の強い透明ボイスと、静かな感情が溢れ出す瞬間の圧倒的な切実さで観る者の涙を誘う実力派。物静かな少女から情熱的なヒロイン、アーティスト活動まで高い完成度を誇る。",
+      bio: "清らかで芯の強い透明ボイスと、静かな感情が溢れ出す瞬間の切実さで涙を誘う実力派。物静かな少女から情熱的なヒロイン、アーティスト活動まで完成度が高い",
       works: [
         { workKey: "rezero", title: "Re:ゼロから始める異世界生活", role: "レム", year: "2016–", medium: "TVアニメ", note: "一途な想いを語る長尺の会話劇でアニメ史に残る名シーンを刻んだ" },
         { workKey: "gotoubun", title: "五等分の花嫁", role: "中野五月", year: "2019–", medium: "TVアニメ・劇場版", note: "真面目で少し意地っ張りな末っ子を愛嬌たっぷりに表現" },
         { workKey: "gochiusa", title: "ご注文はうさぎですか？", role: "チノ（香風智乃）", year: "2014–", medium: "TVアニメ", note: "控えめで優しい看板娘の少しずつ広がる世界を繊細に好演" },
         { workKey: null, title: "宇宙よりも遠い場所", role: "玉木マリ（キマリ）", year: "2018", medium: "TVアニメ", note: "南極を目指す女子高生の等身大の情熱と涙を瑞々しく表現" },
-        { workKey: null, title: "ダンジョンに出会いを求めるのは間違っているだろうか", role: "ヘスティア", year: "2015–", medium: "TVアニメ", note: "快活で愛情深い女神役として長年にわたり親しまれる代表作" }
+        { workKey: null, title: "ダンジョンに出会いを求めるのは間違っているだろうか", role: "ヘスティア", year: "2015–", medium: "TVアニメ", note: "快活で愛情深い女神役として長年親しまれる代表作" }
       ]
     },
     {
@@ -1420,13 +1420,13 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [48, 92],
       waveSeed: 199,
       awards: ["第10回声優アワード 新人女優賞", "第16回パーソナリティ賞"],
-      bio: "眩しいほどの華やかさと、ふとした瞬間に胸を刺す繊細な本音の表現を併せ持つ現代屈指のヒロイン声優。爆笑を誘う全力の掛け合いから伝説的アイドルの光と影まで鮮烈に演じ切る。",
+      bio: "眩しい華やかさと、ふとした瞬間に胸を刺す繊細な本音の表現を併せ持つ現代屈指のヒロイン声優。爆笑を誘う全力の掛け合いから伝説的アイドルの光と影まで鮮烈に演じ切る",
       works: [
         { workKey: "oshinoko", title: "【推しの子】", role: "アイ（星野アイ）", year: "2023", medium: "TVアニメ", note: "完璧なアイドルの輝きと愛を知りたい切実さで世界中を震わせた" },
         { workKey: "konosuba", title: "この素晴らしい世界に祝福を！", role: "めぐみん", year: "2016–", medium: "TVアニメ・劇場版", note: "爆裂魔法の詠唱とコミカルな勢いで唯一無二の当たり役を確立" },
         { workKey: "rezero", title: "Re:ゼロから始める異世界生活", role: "エミリア", year: "2016–", medium: "TVアニメ", note: "優しさと気丈な成長を透明感あふれる声で長年体現" },
         { workKey: null, title: "からかい上手の高木さん", role: "高木さん", year: "2018–2022", medium: "TVアニメ・劇場版", note: "茶目っ気ある間合いと柔らかな好意のニュアンスが絶品" },
-        { workKey: null, title: "Fate/Grand Order", role: "マシュ・キリエライト", year: "2016–", medium: "ゲーム・TVアニメ", note: "誠実で健気な後輩ヒロインとして長年にわたりシリーズを牽引" }
+        { workKey: null, title: "Fate/Grand Order", role: "マシュ・キリエライト", year: "2016–", medium: "ゲーム・TVアニメ", note: "誠実で健気な後輩ヒロインとして長年シリーズを牽引" }
       ]
     },
     {
@@ -1447,10 +1447,10 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [38, 94],
       waveSeed: 211,
       awards: ["第14回助演女優賞", "第17回声優アワード 主演・助演W受賞（史上初）"],
-      bio: "声優アワード史上初の主演・助演ダブル受賞を果たした現代最高峰のカメレオン声優。天真爛漫な幼女アーニャから千年生きる静謐なエルフ・フリーレン、気品ある妃や熱血少年まで同一人物と思えない演技幅を誇る。",
+      bio: "声優アワード史上初の主演・助演ダブル受賞を果たした現代最高峰のカメレオン声優。天真爛漫な幼女アーニャから千年生きる静謐なエルフ・フリーレン、気品ある妃や熱血少年まで、同一人物と思えない演技幅を誇る",
       works: [
         { workKey: "frieren", title: "葬送のフリーレン", role: "フリーレン", year: "2023–", medium: "TVアニメ", note: "悠久の時を生きる淡々とした佇まいと微かな寂寥感を極上の間合いで表現" },
-        { workKey: "spyfamily", title: "SPY×FAMILY", role: "アーニャ・フォージャー", year: "2022–", medium: "TVアニメ・劇場版", note: "無邪気な舌足らず口調と豊かな喜怒哀楽で国民的人気キャラへ" },
+        { workKey: "spyfamily", title: "SPY×FAMILY", role: "アーニャ・フォージャー", year: "2022–", medium: "TVアニメ・劇場版", note: "無邪気な舌足らず口調と豊かな喜怒哀楽で国民的人気キャラに" },
         { workKey: "kusuriya", title: "薬屋のひとりごと", role: "玉葉妃", year: "2023–", medium: "TVアニメ", note: "後宮を華やかに照らす聡明さと包容力ある大人の女性を好演" },
         { workKey: "kimetsu", title: "鬼滅の刃 遊郭編", role: "雛鶴", year: "2021–2022", medium: "TVアニメ", note: "気丈で献身的な妻の佇まいを温かく凛々しく表現" },
         { workKey: "jojo_so", title: "ジョジョの奇妙な冒険 ストーンオーシャン", role: "エンポリオ・アルニーニョ", year: "2021–2023", medium: "TVアニメ", note: "物語の最終局面を担う勇敢な少年を魂の籠った声で演じ切った" }
@@ -1474,9 +1474,9 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [18, 66],
       waveSeed: 223,
       awards: ["第6回新人男優賞", "第17回声優アワード 主演声優賞・MVS W受賞"],
-      bio: "端正な低中音が生み出すスマートな二枚目から、達観したぼっち高校生、豪快な純情大男、突き抜けたギャグキャラまで変幻自在。洗練されたクールさと親しみやすいユーモアを兼ね備える。",
+      bio: "端正な低中音が生むスマートな二枚目から、達観したぼっち高校生、豪快な純情大男、突き抜けたギャグキャラまで変幻自在。洗練されたクールさと親しみやすいユーモアを兼ね備える",
       works: [
-        { workKey: "spyfamily", title: "SPY×FAMILY", role: "ロイド・フォージャー", year: "2022–", medium: "TVアニメ・劇場版", note: "冷静沈着な凄腕スパイと家族に振り回される父の顔を見事に両立" },
+        { workKey: "spyfamily", title: "SPY×FAMILY", role: "ロイド・フォージャー", year: "2022–", medium: "TVアニメ・劇場版", note: "冷静沈着な凄腕スパイと家族に振り回される父の顔を両立" },
         { workKey: "mashle", title: "マッシュル-MASHLE-", role: "ドット・バレット", year: "2023–", medium: "TVアニメ", note: "熱い直情型で愛すべき親友ポジションをエネルギッシュに快演" },
         { workKey: "bluelock", title: "ブルーロック", role: "雪宮剣優", year: "2024–", medium: "TVアニメ", note: "爽やかな佇まいの奥に強い執念を燃やすストライカーを好演" },
         { workKey: "rezero", title: "Re:ゼロから始める異世界生活", role: "ユリウス・ユークリウス", year: "2016–", medium: "TVアニメ", note: "最優の騎士にふさわしい端正な品格と誠実さを体現" },
@@ -1501,10 +1501,10 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [30, 74],
       waveSeed: 227,
       awards: ["第11回新人男優賞", "第13回声優アワード 主演男優賞"],
-      bio: "凛とした若々しさと繊細な影、さらに高い歌唱・パフォーマンス力を併せ持つスター声優。理知的で不器用な相棒役から、感情を爆発させる熱血主人公まで現代アニメの中軸を次々と担う。",
+      bio: "凛とした若々しさと繊細な影、高い歌唱・パフォーマンス力を併せ持つスター声優。理知的で不器用な相棒役から、感情を爆発させる熱血主人公まで現代アニメの中軸を次々と担う",
       works: [
         { workKey: "jujutsu", title: "呪術廻戦", role: "伏黒恵", year: "2020–", medium: "TVアニメ", note: "冷静な判断力と内に秘めた熱い信念を瑞々しく表現" },
-        { workKey: "bluelock", title: "ブルーロック", role: "御影玲王", year: "2022–", medium: "TVアニメ・劇場版", note: "万能な才覚と相棒への激しい葛藤を鮮やかに演じ切った" },
+        { workKey: "bluelock", title: "ブルーロック", role: "御影玲王", year: "2022–", medium: "TVアニメ・劇場版", note: "万能な才覚と相棒への激しい葛藤を演じ切った" },
         { workKey: "mashle", title: "マッシュル-MASHLE-", role: "アビス・レイザー", year: "2023", medium: "TVアニメ", note: "孤独を抱えた魔眼の使い手を切なくクールに表現" },
         { workKey: null, title: "BANANA FISH / フルーツバスケット", role: "アッシュ・リンクス / 草摩夾", year: "2018 / 2019", medium: "TVアニメ", note: "魂を揺さぶる繊細な熱演で主演男優賞に輝いた代表作群" },
         { workKey: null, title: "WIND BREAKER", role: "桜遥", year: "2024–", medium: "TVアニメ", note: "不器用なヤンキー少年が街の温もりに触れていく変化を好演" }
@@ -1528,13 +1528,13 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [24, 68],
       waveSeed: 229,
       awards: ["第8回新人男優賞", "第14回声優アワード 助演男優賞"],
-      bio: "真っ直ぐに抜ける張りのある中低音と、ストイックな真剣味が滲む発声が魅力の実力派。不器用な天才アスリートや実直な委員長から、軽妙な青春主人公・破天荒なムードメーカーまで躍動感あふれる芝居を届ける。",
+      bio: "真っ直ぐに抜ける張りのある中低音と、ストイックな真剣味が滲む発声が魅力の実力派。不器用な天才アスリートや実直な委員長から、軽妙な青春主人公・破天荒なムードメーカーまで躍動感のある芝居を届ける",
       works: [
         { workKey: "haikyu", title: "ハイキュー!!", role: "影山飛雄", year: "2014–2024", medium: "TVアニメ・劇場版", note: "孤独な王様から仲間を信じるセッターへの軌跡を力強く体現" },
         { workKey: "heroaca", title: "僕のヒーローアカデミア", role: "飯田天哉", year: "2016–2026", medium: "TVアニメ・劇場版", note: "生真面目な委員長像に熱い兄想いの魂を宿らせた" },
-        { workKey: "dandadan", title: "ダンダダン", role: "ジジ（円城寺仁）", year: "2024–", medium: "TVアニメ", note: "底抜けの明るさと怪異に抗う優しさの二面性を鮮やかに表現" },
+        { workKey: "dandadan", title: "ダンダダン", role: "ジジ（円城寺仁）", year: "2024–", medium: "TVアニメ", note: "底抜けの明るさと怪異に抗う優しさの二面性を表現" },
         { workKey: "mashle", title: "マッシュル-MASHLE-", role: "ランス・クラウン", year: "2023–", medium: "TVアニメ", note: "クールな優等生と妹愛のギャップを絶妙な緩急で好演" },
-        { workKey: null, title: "ワンパンマン / 青春ブタ野郎シリーズ", role: "ジェノス / 梓川咲太", year: "2015 / 2018", medium: "TVアニメ", note: "真面目なサイボーグと飄々とした思春期主人公という抜群の対比" }
+        { workKey: null, title: "ワンパンマン / 青春ブタ野郎シリーズ", role: "ジェノス / 梓川咲太", year: "2015 / 2018", medium: "TVアニメ", note: "真面目なサイボーグと飄々とした思春期主人公という対比" }
       ]
     },
 
@@ -1557,7 +1557,7 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [48, 90],
       waveSeed: 233,
       awards: ["第15回声優アワード 助演女優賞", "ソロアーティストとしても精力的に活動"],
-      bio: "柔らかな甘さとクールな凛々しさを自在に切り替える令和のスター声優。台詞の少ない役でも息遣いと声色だけで豊かな感情を伝える表現力に優れ、アニメ・ゲーム・音楽と幅広く活躍する。",
+      bio: "柔らかな甘さとクールな凛々しさを切り替える令和のスター声優。台詞の少ない役でも息遣いと声色だけで豊かな感情を伝え、アニメ・ゲーム・音楽と幅広く活躍する",
       works: [
         { workKey: "kimetsu", title: "鬼滅の刃", role: "竈門禰豆子", year: "2019–", medium: "TVアニメ・劇場版", note: "限られた発声と息遣いだけで深い愛情と愛らしさを世界へ届けた" },
         { workKey: null, title: "ようこそ実力至上主義の教室へ", role: "堀北鈴音", year: "2017–", medium: "TVアニメ", note: "孤高の優等生が周囲と向き合っていく変化を端正に表現" },
@@ -1584,10 +1584,10 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [36, 86],
       waveSeed: 239,
       awards: ["第14回声優アワード 新人女優賞", "バイリンガル＆パワフルな表現力が武器"],
-      bio: "圧倒的なエネルギーと芯の太い発声で、令和のアニメシーンに新風を吹き込んだ実力派。破天荒な悪魔や宿命に抗うタフな主人公から明るいプリキュアまで、鮮烈な生命力を画面に叩きつける。",
+      bio: "圧倒的なエネルギーと芯の太い発声で、令和のアニメシーンに新風を吹き込んだ実力派。破天荒な悪魔や宿命に抗うタフな主人公から明るいプリキュアまで、鮮烈な生命力を叩きつける",
       works: [
         { workKey: "chainsaw", title: "チェンソーマン", role: "パワー", year: "2022–", medium: "TVアニメ", note: "傍若無人な魔人のハイテンションさと愛おしい弱さを縦横無尽に快演" },
-        { workKey: "jojo_so", title: "ジョジョの奇妙な冒険 ストーンオーシャン", role: "空条徐倫", year: "2021–2023", medium: "TVアニメ", note: "長年の憧れを力強い覚悟と色気で体現した圧巻の代表作" },
+        { workKey: "jojo_so", title: "ジョジョの奇妙な冒険 ストーンオーシャン", role: "空条徐倫", year: "2021–2023", medium: "TVアニメ", note: "長年の憧れを力強い覚悟と色気で体現した代表作" },
         { workKey: "dragonball", title: "ドラゴンボールDAIMA", role: "パンジ", year: "2024–2025", medium: "TVアニメ", note: "魔界の冒険を彩る快活で頼もしい新ヒロインを瑞々しく表現" },
         { workKey: null, title: "ダンベル何キロ持てる？", role: "紗倉ひびき", year: "2019", medium: "TVアニメ", note: "底抜けの明るさとパワフルな掛け合いで一気に注目を集めた初主演作" },
         { workKey: null, title: "トロピカル〜ジュ！プリキュア", role: "夏海まなつ（キュアサマー）", year: "2021–2022", medium: "TVアニメ", note: "太陽のような前向きさと弾けるエネルギーで子どもから大人まで魅了" }
@@ -1611,9 +1611,9 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [50, 90],
       waveSeed: 241,
       awards: ["第15回新人女優賞", "第18回声優アワード 主演声優賞"],
-      bio: "柔らかな透明感と誠実な芯の強さを備え、近年立て続けに話題作のヒロイン・主人公を射止めている注目株。控えめな佇まいから感情が静かに揺れ動く瞬間の細やかな表現が際立つ。",
+      bio: "柔らかな透明感と誠実な芯の強さを備え、近年立て続けに話題作のヒロイン・主人公を射止めている注目株。控えめな佇まいから感情が静かに揺れ動く瞬間の細やかな表現が際立つ",
       works: [
-        { workKey: "frieren", title: "葬送のフリーレン", role: "フェルン", year: "2023–", medium: "TVアニメ", note: "落ち着き払った敬語と時折見せる年相応の拗ね顔が絶妙な魅力" },
+        { workKey: "frieren", title: "葬送のフリーレン", role: "フェルン", year: "2023–", medium: "TVアニメ", note: "落ち着き払った敬語と時折見せる年相応の拗ね顔が魅力" },
         { workKey: "gwitch", title: "機動戦士ガンダム 水星の魔女", role: "スレッタ・マーキュリー", year: "2022–2023", medium: "TVアニメ", note: "純朴な優しさと揺るがぬ純粋さで主演声優賞を受賞した代表作" },
         { workKey: null, title: "ダーリン・イン・ザ・フランキス", role: "イチゴ", year: "2018", medium: "TVアニメ", note: "揺れる思春期の葛藤を繊細に演じた初期の飛躍作" },
         { workKey: null, title: "Dr.STONE", role: "小川杠", year: "2019–", medium: "TVアニメ", note: "穏やかな優しさと手先の器用さで仲間を支えるヒロインを好演" },
@@ -1638,13 +1638,13 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [44, 86],
       waveSeed: 251,
       awards: ["第17回声優アワード 新人声優賞", "映画・アニメで立て続けに主演抜擢"],
-      bio: "子役出身ならではの自然な台詞回しと抜群のリズム感で急成長を遂げた新世代エース。クールな優等生から勢い満点のギャル系主人公まで、生き生きとしたリアルな呼吸を役に吹き込む。",
+      bio: "子役出身ならではの自然な台詞回しとリズム感で急成長した新世代エース。クールな優等生から勢い満点のギャル系主人公まで、生き生きとしたリアルな呼吸を役に吹き込む",
       works: [
         { workKey: "lycoris", title: "リコリス・リコイル", role: "井ノ上たきな", year: "2022–", medium: "TVアニメ", note: "効率重視のクール少女が相棒と心を通わせる変化を瑞々しく好演" },
         { workKey: "dandadan", title: "ダンダダン", role: "モモ（綾瀬桃）", year: "2024–", medium: "TVアニメ", note: "キレの良い啖呵と恋する乙女の可愛らしさを圧巻のテンポで体現" },
         { workKey: null, title: "SSSS.DYNAZENON", role: "南夢芽", year: "2021", medium: "TVアニメ", note: "等身大のアンニュイさと心の傷の解放を繊細に表現" },
         { workKey: null, title: "負けヒロインが多すぎる！", role: "焼塩檸檬", year: "2024", medium: "TVアニメ", note: "快活な陸上少女の切ない片想いを真っ直ぐに好演" },
-        { workKey: null, title: "空の青さを知る人よ", role: "相生あおい", year: "2019", medium: "劇場アニメ", note: "初主演劇場作で瑞々しい思春期の揺らぎを見事に演じ切った" }
+        { workKey: null, title: "空の青さを知る人よ", role: "相生あおい", year: "2019", medium: "劇場アニメ", note: "初主演の劇場作で瑞々しい思春期の揺らぎを演じ切った" }
       ]
     },
     {
@@ -1665,9 +1665,9 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [40, 86],
       waveSeed: 257,
       awards: ["第17回声優アワード 主演声優賞", "『リコリス・リコイル』で社会現象的評価"],
-      bio: "天性の華やかさと引き込まれるような会話の自然体で、キャラクターを“生きている人間”として立ち上げる実力派。弾ける太陽のような存在感と、静かな孤高の美しさを自在に往復する。",
+      bio: "天性の華やかさと引き込まれる自然な会話で、キャラクターを“生きている人間”として立ち上げる実力派。弾ける太陽のような存在感と、静かな孤高の美しさを行き来する",
       works: [
-        { workKey: "lycoris", title: "リコリス・リコイル", role: "錦木千束", year: "2022–", medium: "TVアニメ", note: "屈託のない笑顔と命を尊ぶ信念を圧倒的な生命力で演じ主演声優賞を受賞" },
+        { workKey: "lycoris", title: "リコリス・リコイル", role: "錦木千束", year: "2022–", medium: "TVアニメ", note: "屈託のない笑顔と命を尊ぶ信念を圧倒的な生命力で演じ、主演声優賞を受賞" },
         { workKey: "eupho", title: "響け！ユーフォニアム", role: "高坂麗奈", year: "2015–2026", medium: "TVアニメ・劇場版", note: "特別でありたいと願う孤高のトランペット奏者を凛として表現" },
         { workKey: null, title: "ぐらんぶる", role: "古手川千紗", year: "2018–", medium: "TVアニメ", note: "クールなツッコミと海を愛する純粋さを爽やかに好演" },
         { workKey: null, title: "クズの本懐", role: "安楽岡花火", year: "2017", medium: "TVアニメ", note: "繊細でヒリつく思春期の心の揺れをリアルな吐息で体現" },
@@ -1692,9 +1692,9 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [26, 70],
       waveSeed: 263,
       awards: ["第15回声優アワード 新人男優賞", "2020年代の話題作で主演を連発"],
-      bio: "抜け感のある現代的な低中音と、感情を静かに乗せる自然体の芝居が光る新世代の筆頭格。シュールな無表情主人公から熱血の臆病戦士、冷徹な忍まで、2020年代のヒット作で存在感を拡大し続けている。",
+      bio: "抜け感のある現代的な低中音と、感情を静かに乗せる自然体の芝居が光る新世代の筆頭格。シュールな無表情主人公から熱血の臆病戦士、冷徹な忍まで、2020年代のヒット作で存在感を広げている",
       works: [
-        { workKey: "frieren", title: "葬送のフリーレン", role: "シュタルク", year: "2023–", medium: "TVアニメ", note: "臆病さと心優しさ、いざという時の勇敢さを愛すべき等身大で体現" },
+        { workKey: "frieren", title: "葬送のフリーレン", role: "シュタルク", year: "2023–", medium: "TVアニメ", note: "臆病さと心優しさ、いざという時の勇敢さを等身大で体現" },
         { workKey: "mashle", title: "マッシュル-MASHLE-", role: "マッシュ・バーンデッド", year: "2023–", medium: "TVアニメ", note: "淡々としたマイペースさと仲間想いの芯の強さで笑いと爽快感を生んだ" },
         { workKey: null, title: "地獄楽", role: "画眉丸", year: "2023–", medium: "TVアニメ", note: "妻への想いを胸に秘めた冷徹な最強の忍を重厚に好演" },
         { workKey: null, title: "GREAT PRETENDER", role: "枝村真人", year: "2020", medium: "アニメ", note: "翻弄される自称天才詐欺師を軽妙かつ人間味豊かに表現し注目を浴びた" },
@@ -1719,9 +1719,9 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [34, 78],
       waveSeed: 269,
       awards: ["第18回声優アワード 主演声優賞（2024年）"],
-      bio: "等身大の誠実な少年声から、勝負の瞬間に牙を剥くような剥き出しの熱量への変貌で一気にスターダムへ駆け上がった新世代主演声優。聴き手の胸を熱くする真っ直ぐな突破力が最大の武器。",
+      bio: "等身大の誠実な少年声から、勝負の瞬間に牙を剥くような剥き出しの熱量への変貌で一気にスターダムへ駆け上がった新世代主演声優。真っ直ぐな突破力が最大の武器",
       works: [
-        { workKey: "bluelock", title: "ブルーロック", role: "潔世一", year: "2022–", medium: "TVアニメ・劇場版", note: "平凡な高校生がエゴを覚醒させる渇望と快感を体現し主演声優賞を受賞" },
+        { workKey: "bluelock", title: "ブルーロック", role: "潔世一", year: "2022–", medium: "TVアニメ・劇場版", note: "平凡な高校生がエゴを覚醒させる渇望と快感を体現し、主演声優賞を受賞" },
         { workKey: null, title: "ガチアクタ", role: "ルド", year: "2025", medium: "TVアニメ", note: "怒りと純粋さを抱えて奈落から這い上がる新世代アクション主人公" },
         { workKey: null, title: "全修。", role: "ルーク・ブレイブハート", year: "2025", medium: "TVアニメ", note: "王道勇者の爽やかさと心の揺らぎを瑞々しく表現" },
         { workKey: null, title: "多数欠", role: "成田実篤", year: "2024", medium: "TVアニメ", note: "頭脳戦の緊迫感と仲間を導く芯の強さを好演" },
@@ -1746,13 +1746,13 @@ window.SEIYUU_ATLAS_DATA = (function () {
       pitchRange: [32, 80],
       waveSeed: 277,
       awards: ["第18回新人声優賞（2024年）", "第20回声優アワード 主演声優賞（2026年）"],
-      bio: "『チェンソーマン』デンジ役への大抜擢で鮮烈な脚光を浴び、2026年には第20回声優アワード主演声優賞を受賞した令和を代表する新鋭。飾らない生々しい芝居と爆発的な衝動表現で観る者を釘付けにする。",
+      bio: "『チェンソーマン』デンジ役への大抜擢で脚光を浴び、2026年には第20回声優アワード主演声優賞を受賞した令和を代表する新鋭。飾らない生々しい芝居と爆発的な衝動表現で観る者を釘付けにする",
       works: [
-        { workKey: "chainsaw", title: "チェンソーマン", role: "デンジ", year: "2022–", medium: "TVアニメ・劇場版", note: "等身大の欲望と切ない純粋さ、チェンソー起動時の狂騒を鮮烈に体現" },
+        { workKey: "chainsaw", title: "チェンソーマン", role: "デンジ", year: "2022–", medium: "TVアニメ・劇場版", note: "等身大の欲望と切ない純粋さ、チェンソー起動時の狂騒を体現" },
         { workKey: "kuroshitsuji", title: "黒執事 -寄宿学校編-", role: "グレゴリー・バイオレット", year: "2024", medium: "TVアニメ", note: "ミステリアスな監督生役で静かな表現力の幅を証明" },
         { workKey: null, title: "逃げ上手の若君", role: "吹雪", year: "2024", medium: "TVアニメ", note: "爽やかな軍師の顔と戦場での鋭い剣戟の二面性を好演" },
-        { workKey: null, title: "WIND BREAKER", role: "兎耳山丁子", year: "2024", medium: "TVアニメ", note: "無邪気な危うさと孤独な強者の葛藤を鮮やかに演じ切った" },
-        { workKey: null, title: "花ざかりの君たちへ / 機動警察パトレイバー EZY", role: "中津秀一 / 天鳥桔平", year: "2026", medium: "TVアニメ・新作", note: "新世代の主役級として活躍のフィールドをさらに拡大中" }
+        { workKey: null, title: "WIND BREAKER", role: "兎耳山丁子", year: "2024", medium: "TVアニメ", note: "無邪気な危うさと孤独な強者の葛藤を演じ切った" },
+        { workKey: null, title: "花ざかりの君たちへ / 機動警察パトレイバー EZY", role: "中津秀一 / 天鳥桔平", year: "2026", medium: "TVアニメ・新作", note: "新世代の主役級として活躍のフィールドを拡大中" }
       ]
     }
   ];
@@ -1761,31 +1761,31 @@ window.SEIYUU_ATLAS_DATA = (function () {
     {
       period: "1950s — 1960s",
       title: "黎明期：ラジオドラマ・洋画吹替とTVアニメの誕生",
-      body: "NHK放送劇団や舞台俳優を中心に「声の芝居」の土台が形成された時代。『鉄腕アトム』や『ゲゲゲの鬼太郎』など国産TVアニメの黎明とともに、アニメ独自の少年声・キャラクター表現が芽生えました。",
+      body: "NHK放送劇団や舞台俳優を中心に「声の芝居」の土台が形成された時代。『鉄腕アトム』や『ゲゲゲの鬼太郎』など国産TVアニメの黎明とともに、アニメ独自の少年声・キャラクター表現が芽生えた",
       actors: ["nozawa-masako", "furukawa-toshio"]
     },
     {
       period: "1970s — 1980s",
       title: "第1次・第2次ブーム：アニメ文化の定着と専門プロダクション",
-      body: "『宇宙戦艦ヤマト』『機動戦士ガンダム』『ドラゴンボール』『うる星やつら』のヒットで声優という職業が広く認知。専門養成所や声優事務所が整備され、世代を超える国民的ボイスが次々と誕生しました。",
+      body: "『宇宙戦艦ヤマト』『機動戦士ガンダム』『ドラゴンボール』『うる星やつら』のヒットで声優という職業が広く認知された。専門養成所や声優事務所が整備され、世代を超える国民的ボイスが次々と誕生",
       actors: ["tanaka-mayumi", "yamadera-koichi", "takayama-minami", "yamaguchi-kappei"]
     },
     {
       period: "1990s",
       title: "第3次ブーム：マルチメディア展開とアーティスト活動の幕開け",
-      body: "『新世紀エヴァンゲリオン』『美少女戦士セーラームーン』『名探偵コナン』『ONE PIECE』が時代を席巻。声優が主題歌・ラジオ・雑誌の表紙を飾るマルチな表現者へと進化しました。",
+      body: "『新世紀エヴァンゲリオン』『美少女戦士セーラームーン』『名探偵コナン』『ONE PIECE』が時代を席巻。声優が主題歌・ラジオ・雑誌の表紙を飾るマルチな表現者へ進化した",
       actors: ["hayashibara-megumi", "mitsuishi-kotono", "otsuka-akio", "sakamoto-maaya"]
     },
     {
       period: "2000s — 2010s",
       title: "黄金期：深夜アニメの隆盛と「声優アワード」創設",
-      body: "2007年に声優アワードが創設され、声優の文化的地位が確立。『コードギアス』『銀魂』『進撃の巨人』『物語シリーズ』『鬼滅の刃』など作品ジャンルの多様化に伴い、高度な演技幅とライブ表現が花開きました。",
+      body: "2007年に声優アワードが創設され、声優の文化的地位が確立。『コードギアス』『銀魂』『進撃の巨人』『物語シリーズ』『鬼滅の刃』など作品ジャンルの多様化に伴い、高度な演技幅とライブ表現が花開いた",
       actors: ["kamiya-hiroshi", "nakamura-yuichi", "hanazawa-kana", "hayami-saori", "kaji-yuki", "hanae-natsuki"]
     },
     {
       period: "2020s — 2026",
       title: "世界同時配信時代：ボーダレス化する声の芸術",
-      body: "『呪術廻戦』『SPY×FAMILY』『葬送のフリーレン』『薬屋のひとりごと』『チェンソーマン』『ダンダダン』が世界同時配信で熱狂を創出。自然体のリアリズムと多彩な憑依力を備えた新世代が世界を魅了しています。",
+      body: "『呪術廻戦』『SPY×FAMILY』『葬送のフリーレン』『薬屋のひとりごと』『チェンソーマン』『ダンダダン』が世界同時配信で熱狂を創出。自然体のリアリズムと多彩な憑依力を備えた新世代が世界を魅了している",
       actors: ["tanezaki-atsumi", "ichinose-kana", "wakayama-shion", "ura-kazuki", "toya-kikunosuke"]
     }
   ];
