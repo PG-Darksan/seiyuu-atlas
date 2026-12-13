@@ -2,7 +2,7 @@
 
 日本の有名声優48名（レジェンド・ベテラン・第一線スター・注目次世代）のプロフィール、声質傾向、経歴、代表登場作品を、**著作権・肖像権に配慮した形**でまとめた静的Webアーカイブサイトです。
 
-- **公開URL（GitHub Pages）**: https://pg-darksan.github.io/seiyuu-atlas/
+- **公開URL（GitHub Pages）**: https://seiyuu-atlas.hisator-notebook.com/
 
 ## 主な特徴
 
